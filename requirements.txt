@@ -1,0 +1,5 @@
+openai>=1.40
+pydantic>=2.6
+pypdf>=4.0
+reportlab>=4.0   # only to rebuild the demo PDFs
+pytest>=8.0

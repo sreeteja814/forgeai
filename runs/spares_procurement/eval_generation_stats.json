@@ -1,0 +1,15 @@
+{
+  "facts_rejected_too_long": 0,
+  "facts_rejected_not_in_source": 0,
+  "multidoc_rejected_not_spanning": 1,
+  "oos_rejected_looks_answerable": 1,
+  "total_cases": 24,
+  "by_type": {
+    "answerable": 7,
+    "multi_doc": 3,
+    "tool": 3,
+    "table_policy": 3,
+    "ambiguous": 4,
+    "out_of_scope": 4
+  }
+}

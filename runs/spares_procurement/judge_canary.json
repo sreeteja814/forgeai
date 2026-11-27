@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "case": "A01",
+      "accepts_correct": true,
+      "rejects_wrong": true,
+      "facts": [
+        "30 days written notice"
+      ],
+      "wrong_answer_from": "A02"
+    },
+    {
+      "case": "A02",
+      "accepts_correct": true,
+      "rejects_wrong": true,
+      "facts": [
+        "at least 7 days before the vessel's planned arrival"
+      ],
+      "wrong_answer_from": "A03"
+    },
+    {
+      "case": "A03",
+      "accepts_correct": true,
+      "rejects_wrong": true,
+      "facts": [
+        "USD 180 per consignment"
+      ],
+      "wrong_answer_from": "A04"
+    }
+  ],
+  "passed": true
+}

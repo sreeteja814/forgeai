@@ -1,0 +1,31 @@
+part_no,description,category,compatible_equipment,unit,unit_price_usd,stock_qty,warehouse,supplier,lead_time_days
+PMS-1001,Fuel injector nozzle,Main engine,MAN B&W 6S50MC-C,piece,412.00,18,Singapore,Poseidon Marine Supplies,10
+PMS-1002,Exhaust valve spindle,Main engine,MAN B&W 6S50MC-C,piece,2850.00,3,Singapore,Poseidon Marine Supplies,28
+PMS-1003,Piston ring set (1 cylinder),Main engine,MAN B&W 6S50MC-C,set,1340.00,6,Singapore,Poseidon Marine Supplies,21
+PMS-1004,Cylinder liner O-ring kit,Main engine,MAN B&W 6S50MC-C,kit,96.50,40,Rotterdam,Poseidon Marine Supplies,7
+PMS-1005,Starting air valve overhaul kit,Main engine,MAN B&W 6S50MC-C,kit,268.00,9,Rotterdam,Poseidon Marine Supplies,14
+HLE-2001,Turbocharger bearing set,Turbocharger,ABB TPL65,set,3120.00,2,Mumbai,Harbourline Engineering,35
+HLE-2002,Turbocharger nozzle ring,Turbocharger,ABB TPL65,piece,5480.00,0,Mumbai,Harbourline Engineering,45
+HLE-2003,Air filter silencer element,Turbocharger,ABB TPL65,piece,188.00,14,Mumbai,Harbourline Engineering,10
+PMS-1101,Generator fuel pump plunger,Auxiliary engine,Yanmar 6EY18ALW,piece,534.00,7,Singapore,Poseidon Marine Supplies,12
+PMS-1102,Aux engine cylinder head gasket,Auxiliary engine,Yanmar 6EY18ALW,piece,74.00,30,Singapore,Poseidon Marine Supplies,7
+PMS-1103,Aux engine lube oil filter cartridge,Auxiliary engine,Yanmar 6EY18ALW,piece,38.50,120,Rotterdam,Poseidon Marine Supplies,5
+HLE-2101,Purifier bowl O-ring kit,Separator,Alfa Laval MOPX 207,kit,142.00,22,Mumbai,Harbourline Engineering,8
+HLE-2102,Purifier gravity disc set,Separator,Alfa Laval MOPX 207,set,610.00,4,Mumbai,Harbourline Engineering,20
+HLE-2103,Purifier vertical shaft bearing,Separator,Alfa Laval MOPX 207,piece,455.00,5,Mumbai,Harbourline Engineering,18
+HLE-2201,Centrifugal pump mechanical seal 45mm,Pumps,Naniwa FCV-125,piece,295.00,11,Mumbai,Harbourline Engineering,12
+HLE-2202,Pump impeller bronze 125mm,Pumps,Naniwa FCV-125,piece,720.00,2,Mumbai,Harbourline Engineering,30
+HLE-2203,Pump shaft sleeve,Pumps,Naniwa FCV-125,piece,160.00,8,Mumbai,Harbourline Engineering,14
+PMS-1201,Air compressor valve plate kit,Compressor,Sperre HV2/200,kit,385.00,6,Rotterdam,Poseidon Marine Supplies,15
+PMS-1202,Compressor piston ring set,Compressor,Sperre HV2/200,set,212.00,10,Rotterdam,Poseidon Marine Supplies,15
+PMS-1301,Boiler burner nozzle,Boiler,Aalborg OL,piece,248.00,12,Singapore,Poseidon Marine Supplies,10
+PMS-1302,Boiler gauge glass kit,Boiler,Aalborg OL,kit,131.00,16,Singapore,Poseidon Marine Supplies,7
+HLE-2301,Steering gear hydraulic seal kit,Steering gear,Rolls-Royce SR642,kit,980.00,3,Mumbai,Harbourline Engineering,25
+HLE-2302,Steering gear hydraulic filter,Steering gear,Rolls-Royce SR642,piece,118.00,15,Mumbai,Harbourline Engineering,9
+PMS-1401,Fresh water generator anode,Fresh water generator,Alfa Laval JWP-26,piece,64.00,25,Singapore,Poseidon Marine Supplies,6
+PMS-1402,FWG plate heat exchanger gasket,Fresh water generator,Alfa Laval JWP-26,piece,57.00,48,Singapore,Poseidon Marine Supplies,6
+HLE-2401,Oily water separator coalescer,Pollution control,RWO SKIT/S 2.5,piece,690.00,4,Mumbai,Harbourline Engineering,21
+HLE-2402,15 ppm bilge alarm sensor cell,Pollution control,RWO SKIT/S 2.5,piece,1250.00,1,Mumbai,Harbourline Engineering,40
+PMS-1501,Mooring winch brake lining,Deck machinery,Kawasaki MW-20,set,870.00,2,Singapore,Poseidon Marine Supplies,30
+PMS-1502,Hydraulic hose assembly 1 inch 2m,Deck machinery,Kawasaki MW-20,piece,92.00,35,Rotterdam,Poseidon Marine Supplies,5
+PMS-1601,Lifeboat release hook service kit,Safety,Davit LB-26,kit,1540.00,2,Rotterdam,Poseidon Marine Supplies,28

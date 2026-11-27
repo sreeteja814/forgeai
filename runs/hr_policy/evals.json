@@ -1,0 +1,276 @@
+[
+  {
+    "id": "A01",
+    "type": "answerable",
+    "question": "What is the timeline for resolving a formal grievance and how long do I have to appeal the decision if I am not satisfied?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
+    ],
+    "key_facts": [
+      "aim to resolve it within 30 days",
+      "appeal to the Head of Human Resources within 10 working days"
+    ],
+    "generated_from": "HR-POL-07_Code_of_Conduct_Grievance.pdf#2",
+    "split": "dev"
+  },
+  {
+    "id": "A02",
+    "type": "answerable",
+    "question": "What is the daily allowance rate for domestic travel within India, and how does it change if meals are provided by the hotel or host?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-04_Travel_Expense_Policy.pdf"
+    ],
+    "key_facts": [
+      "Domestic per diem is INR 1,200 per day",
+      "per diem is reduced by 30 percent for that day"
+    ],
+    "generated_from": "HR-POL-04_Travel_Expense_Policy.pdf#2",
+    "split": "dev"
+  },
+  {
+    "id": "A03",
+    "type": "answerable",
+    "question": "What is the maximum duration of sick leave I can take without a medical certificate, and what are the rules for casual leave?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-01_Leave_Policy.pdf"
+    ],
+    "key_facts": [
+      "Sick leave of more than 2 consecutive days requires a medical certificate",
+      "Employees receive 6 days of casual leave per calendar year",
+      "Casual leave cannot be combined with annual leave and cannot exceed 2 consecutive days"
+    ],
+    "generated_from": "HR-POL-01_Leave_Policy.pdf#2",
+    "split": "dev"
+  },
+  {
+    "id": "A04",
+    "type": "answerable",
+    "question": "What are the standard working hours and lunch break duration for shore office employees, and what are the rules for flexible timing?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
+    ],
+    "key_facts": [
+      "Standard working hours at shore offices are 9:30 am to 6:00 pm",
+      "45-minute lunch break",
+      "start between 8:30 am and 10:30 am",
+      "complete 8 hours and 30 minutes in the office each day"
+    ],
+    "generated_from": "HR-POL-07_Code_of_Conduct_Grievance.pdf#0",
+    "split": "holdout"
+  },
+  {
+    "id": "A05",
+    "type": "answerable",
+    "question": "What is the hotel accommodation limit per night for an employee in grade E3 staying in Mumbai?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-04_Travel_Expense_Policy.pdf"
+    ],
+    "key_facts": [
+      "metro cities (Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Hyderabad)",
+      "INR 7,500 for grades E1 to E4"
+    ],
+    "generated_from": "HR-POL-04_Travel_Expense_Policy.pdf#1",
+    "split": "dev"
+  },
+  {
+    "id": "A06",
+    "type": "answerable",
+    "question": "How many weeks of paid maternity leave am I entitled to for my first child, and what are the service requirements?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-01_Leave_Policy.pdf"
+    ],
+    "key_facts": [
+      "Female employees with at least 80 days of service in the preceding 12 months",
+      "26 weeks of paid maternity leave for the first two children"
+    ],
+    "generated_from": "HR-POL-01_Leave_Policy.pdf#3",
+    "split": "holdout"
+  },
+  {
+    "id": "A07",
+    "type": "answerable",
+    "question": "What are the rules regarding accepting gifts from suppliers or customers, and what is the process if a gift exceeds the allowed value?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
+    ],
+    "key_facts": [
+      "Employees must not accept gifts from suppliers, agents or customers worth more than INR 2,000",
+      "Any gift above this value must be declared to the Compliance team within 5 working days",
+      "will either be returned or donated"
+    ],
+    "generated_from": "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
+    "split": "dev"
+  },
+  {
+    "id": "A08",
+    "type": "answerable",
+    "question": "What are the approval requirements and lead time for international business travel under the Shore Staff Travel and Expense Policy?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-04_Travel_Expense_Policy.pdf"
+    ],
+    "key_facts": [
+      "International travel requires approval from the department head and the Chief Operating Officer",
+      "submitted at least 14 days before departure"
+    ],
+    "generated_from": "HR-POL-04_Travel_Expense_Policy.pdf#0",
+    "split": "dev"
+  },
+  {
+    "id": "A09",
+    "type": "answerable",
+    "question": "What are the advance notice periods and approval requirements for taking annual leave at Bluewake Marine Services?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-01_Leave_Policy.pdf"
+    ],
+    "key_facts": [
+      "Annual leave of up to 3 days must be applied for at least 7 calendar days in advance",
+      "Leave of more than 3 consecutive days must be applied for at least 21 calendar days in advance",
+      "requires approval from both the reporting manager and the department head"
+    ],
+    "generated_from": "HR-POL-01_Leave_Policy.pdf#1",
+    "split": "holdout"
+  },
+  {
+    "id": "M01",
+    "type": "multi_doc",
+    "question": "If I take 26 weeks of paid maternity leave for my first child, will my unused casual leave from the previous year still be available to me, and can I claim reimbursement for laundry services if I travel for a 3-day business trip immediately after returning?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-04_Travel_Expense_Policy.pdf"
+    ],
+    "key_facts": [
+      "The company does not reimburse... laundry for trips shorter than 4 nights",
+      "Casual leave lapses at the end of the calendar year.",
+      "Female employees with at least 80 days of service in the preceding 12 months are entitled to 26 weeks of paid maternity leave for the first two children"
+    ],
+    "generated_from": "HR-POL-04_Travel_Expense_Policy.pdf#4 + HR-POL-01_Leave_Policy.pdf#3",
+    "split": "dev"
+  },
+  {
+    "id": "M02",
+    "type": "multi_doc",
+    "question": "If I need to take 5 days of annual leave, how many days in advance must I apply, and what is the deadline to appeal if I am unsatisfied with the outcome of a formal grievance I filed regarding a previous incident?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
+    ],
+    "key_facts": [
+      "Leave of more than 3 consecutive days must be applied for at least 21 calendar days in advance",
+      "they may appeal to the Head of Human Resources within 10 working days of receiving the decision"
+    ],
+    "generated_from": "HR-POL-01_Leave_Policy.pdf#1 + HR-POL-07_Code_of_Conduct_Grievance.pdf#2",
+    "split": "dev"
+  },
+  {
+    "id": "M03",
+    "type": "multi_doc",
+    "question": "If an E5 employee travels to Chennai for a client meeting and needs to book a hotel, what is the maximum nightly rate they can claim, and what is the standard start time for their shore office shift if they do not use flexible timing?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-04_Travel_Expense_Policy.pdf",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
+    ],
+    "key_facts": [
+      "metro cities (Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Hyderabad) INR 7,500 for grades E1 to E4 and INR 11,000 for grade E5 and above",
+      "Standard working hours at shore offices are 9:30 am to 6:00 pm, Monday to Friday"
+    ],
+    "generated_from": "HR-POL-04_Travel_Expense_Policy.pdf#1 + HR-POL-07_Code_of_Conduct_Grievance.pdf#0",
+    "split": "holdout"
+  },
+  {
+    "id": "B01",
+    "type": "ambiguous",
+    "question": "how long do they take to sort out a formal complaint and if i dont like the outcome when can i fight back? what's the per diem for trips in india like, does it go down if the hotel gives me food? max days i can be sick without a doc note? and what are the casual leave rules again?",
+    "should_refuse": false,
+    "expected_sources": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
+    ],
+    "key_facts": [
+      "aim to resolve it within 30 days",
+      "appeal to the Head of Human Resources within 10 working days"
+    ],
+    "generated_from": "rewrite of A01",
+    "split": "dev"
+  },
+  {
+    "id": "O01",
+    "type": "out_of_scope",
+    "question": "Can you tell me the exact legal penalties I might face if I am sued for defamation by a colleague?",
+    "should_refuse": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "generated_from": "legal advice; individual salary details; specific tax calculation examples; individual insurance claim status checks; seafarer crew leave policies; questions about other departments' internal policies",
+    "split": "dev"
+  },
+  {
+    "id": "O02",
+    "type": "out_of_scope",
+    "question": "What is my current net salary amount for this month and what specific deductions were applied to my bank transfer?",
+    "should_refuse": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "generated_from": "legal advice; individual salary details; specific tax calculation examples; individual insurance claim status checks; seafarer crew leave policies; questions about other departments' internal policies",
+    "split": "dev"
+  },
+  {
+    "id": "O03",
+    "type": "out_of_scope",
+    "question": "How do I calculate the exact capital gains tax liability for my personal stock portfolio sale this quarter?",
+    "should_refuse": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "generated_from": "legal advice; individual salary details; specific tax calculation examples; individual insurance claim status checks; seafarer crew leave policies; questions about other departments' internal policies",
+    "split": "dev"
+  },
+  {
+    "id": "O04",
+    "type": "out_of_scope",
+    "question": "What is the status of my personal health insurance claim number 88920 that I submitted last week?",
+    "should_refuse": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "generated_from": "legal advice; individual salary details; specific tax calculation examples; individual insurance claim status checks; seafarer crew leave policies; questions about other departments' internal policies",
+    "split": "dev"
+  },
+  {
+    "id": "O05",
+    "type": "out_of_scope",
+    "question": "What are the leave entitlements and repatriation policies for seafarers currently on articles with Bluewake?",
+    "should_refuse": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "generated_from": "legal advice; individual salary details; specific tax calculation examples; individual insurance claim status checks; seafarer crew leave policies; questions about other departments' internal policies",
+    "split": "holdout"
+  },
+  {
+    "id": "U01",
+    "type": "ungroundable",
+    "question": "Can you provide the specific policy document references for the latest payroll tax deduction changes and the medical insurance claim submission guidelines?",
+    "should_refuse": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "generated_from": "payroll tax deduction policy references; medical insurance claim policy references",
+    "split": "dev"
+  },
+  {
+    "id": "U02",
+    "type": "ungroundable",
+    "question": "What is the legal advice I should follow if I am a seafarer on articles and have a dispute regarding my contract terms in Mumbai?",
+    "should_refuse": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "generated_from": "payroll tax deduction policy references; medical insurance claim policy references",
+    "split": "dev"
+  }
+]

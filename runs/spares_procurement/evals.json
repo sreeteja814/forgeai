@@ -1,0 +1,336 @@
+[
+  {
+    "id": "A01",
+    "type": "answerable",
+    "question": "What is the written notice period for revising prices on items with raw-material surcharges over 8 percent?",
+    "should_refuse": false,
+    "expected_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "key_facts": [
+      "30 days written notice"
+    ],
+    "generated_from": "Supplier_Terms_Poseidon_Marine.pdf#0",
+    "split": "dev"
+  },
+  {
+    "id": "A02",
+    "type": "answerable",
+    "question": "How many days before a vessel's planned arrival must parts be delivered according to the lead time planning policy?",
+    "should_refuse": false,
+    "expected_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf"
+    ],
+    "key_facts": [
+      "at least 7 days before the vessel's planned arrival"
+    ],
+    "generated_from": "PRC-POL-02_Spares_Procurement_Policy.pdf#3",
+    "split": "holdout"
+  },
+  {
+    "id": "A03",
+    "type": "answerable",
+    "question": "What is the charge for delivering spare parts to Indian ports other than Mumbai?",
+    "should_refuse": false,
+    "expected_sources": [
+      "Supplier_Terms_Harbourline_Engineering.pdf"
+    ],
+    "key_facts": [
+      "USD 180 per consignment"
+    ],
+    "generated_from": "Supplier_Terms_Harbourline_Engineering.pdf#0",
+    "split": "holdout"
+  },
+  {
+    "id": "A04",
+    "type": "answerable",
+    "question": "What discount percentage does Poseidon offer for orders between USD 20,000 and USD 49,999?",
+    "should_refuse": false,
+    "expected_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "key_facts": [
+      "6 percent for orders between USD 20,000 and USD 49,999"
+    ],
+    "generated_from": "Supplier_Terms_Poseidon_Marine.pdf#1",
+    "split": "dev"
+  },
+  {
+    "id": "A05",
+    "type": "answerable",
+    "question": "Who is responsible for approving purchase orders between USD 5,000 and USD 25,000?",
+    "should_refuse": false,
+    "expected_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf"
+    ],
+    "key_facts": [
+      "require approval by the Purchasing Manager"
+    ],
+    "generated_from": "PRC-POL-02_Spares_Procurement_Policy.pdf#0",
+    "split": "dev"
+  },
+  {
+    "id": "A06",
+    "type": "answerable",
+    "question": "What is the cost for a class certificate if we request one from Harbourline?",
+    "should_refuse": false,
+    "expected_sources": [
+      "Supplier_Terms_Harbourline_Engineering.pdf"
+    ],
+    "key_facts": [
+      "USD 75 per certificate"
+    ],
+    "generated_from": "Supplier_Terms_Harbourline_Engineering.pdf#2",
+    "split": "dev"
+  },
+  {
+    "id": "A07",
+    "type": "answerable",
+    "question": "What is the minimum surcharge for urgent delivery of in-stock items?",
+    "should_refuse": false,
+    "expected_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "key_facts": [
+      "minimum USD 250"
+    ],
+    "generated_from": "Supplier_Terms_Poseidon_Marine.pdf#2",
+    "split": "dev"
+  },
+  {
+    "id": "M01",
+    "type": "multi_doc",
+    "question": "How many days after receipt must damaged parts be reported to the supplier, and what is the GST rate on the invoice?",
+    "should_refuse": false,
+    "expected_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf"
+    ],
+    "key_facts": [
+      "GST at 18 percent",
+      "reported to the supplier within 7 days"
+    ],
+    "generated_from": "Supplier_Terms_Harbourline_Engineering.pdf#2 + PRC-POL-02_Spares_Procurement_Policy.pdf#3",
+    "split": "dev"
+  },
+  {
+    "id": "M02",
+    "type": "multi_doc",
+    "question": "For a USD 25,000 purchase order, how do the volume discounts from Harbourline and Poseidon compare?",
+    "should_refuse": false,
+    "expected_sources": [
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "key_facts": [
+      "Harbourline offers a flat 5 percent discount",
+      "Poseidon grants... 6 percent for orders between USD 20,000 and USD 49,999"
+    ],
+    "generated_from": "Supplier_Terms_Harbourline_Engineering.pdf#1 + Supplier_Terms_Poseidon_Marine.pdf#1",
+    "split": "dev"
+  },
+  {
+    "id": "M03",
+    "type": "multi_doc",
+    "question": "If a critical spare fails and the warehouse stock hits zero, what is the replenishment deadline and can an unused special-order part be returned?",
+    "should_refuse": false,
+    "expected_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "key_facts": [
+      "Purchasing must raise a replenishment order within 2 working days",
+      "Parts ordered specially for Bluewake... cannot be returned"
+    ],
+    "generated_from": "PRC-POL-02_Spares_Procurement_Policy.pdf#2 + Supplier_Terms_Poseidon_Marine.pdf#3",
+    "split": "holdout"
+  },
+  {
+    "id": "T01",
+    "type": "tool",
+    "question": "What is the lead time in days for the Exhaust valve spindle (PMS-1002)?",
+    "should_refuse": false,
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "28"
+    ],
+    "generated_from": "spares_catalogue.csv row PMS-1002",
+    "split": "holdout"
+  },
+  {
+    "id": "T02",
+    "type": "tool",
+    "question": "How much would it cost to buy 2 units of the 15 ppm bilge alarm sensor cell (HLE-2402)?",
+    "should_refuse": false,
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "2500.00"
+    ],
+    "generated_from": "spares_catalogue.csv row HLE-2402",
+    "split": "dev"
+  },
+  {
+    "id": "T03",
+    "type": "tool",
+    "question": "Which warehouse holds the stock for the Compressor piston ring set (PMS-1202)?",
+    "should_refuse": false,
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "Rotterdam"
+    ],
+    "generated_from": "spares_catalogue.csv row PMS-1202",
+    "split": "dev"
+  },
+  {
+    "id": "P01",
+    "type": "table_policy",
+    "question": "If Bluewake Marine Services places an order for 55 pieces of part HLE-2003 (Air filter silencer element) from Harbourline Engineering, what is the total order value before the volume discount is applied?",
+    "should_refuse": false,
+    "expected_sources": [
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "unit_price_usd: 188.00",
+      "flat 5 percent discount on any purchase order with a value of USD 10,000 or more"
+    ],
+    "generated_from": "spares_catalogue.csv row HLE-2003 + Supplier_Terms_Harbourline_Engineering.pdf#1",
+    "split": "dev"
+  },
+  {
+    "id": "P02",
+    "type": "table_policy",
+    "question": "If Bluewake orders 20 kits of the Air compressor valve plate kit (PMS-1201) from Poseidon, what is the total order value before any discount, and what is the applicable volume discount tier?",
+    "should_refuse": false,
+    "expected_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "unit_price_usd: 385.00",
+      "7,700",
+      "3 percent for orders between USD 5,000 and USD 19,999"
+    ],
+    "generated_from": "spares_catalogue.csv row PMS-1201 + Supplier_Terms_Poseidon_Marine.pdf#1",
+    "split": "holdout"
+  },
+  {
+    "id": "P03",
+    "type": "table_policy",
+    "question": "If the Technical Purchasing team orders 200 pieces of the Aux engine cylinder head gasket (PMS-1102) from Poseidon Marine Supplies, what is the total cost and what specific documentation requirement applies to this order?",
+    "should_refuse": false,
+    "expected_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "14800",
+      "obtain at least two competitive quotations",
+      "recorded in the purchase order"
+    ],
+    "generated_from": "spares_catalogue.csv row PMS-1102 + PRC-POL-02_Spares_Procurement_Policy.pdf#1",
+    "split": "dev"
+  },
+  {
+    "id": "B01",
+    "type": "ambiguous",
+    "question": "how long do u gotta wait to change prices if the raw stuff surcharge is like 8+ percent?",
+    "should_refuse": false,
+    "expected_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "key_facts": [
+      "30 days written notice"
+    ],
+    "generated_from": "rewrite of A01",
+    "split": "dev"
+  },
+  {
+    "id": "B02",
+    "type": "ambiguous",
+    "question": "how many days before ship gets in r the parts due? per lead time policy?",
+    "should_refuse": false,
+    "expected_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf"
+    ],
+    "key_facts": [
+      "at least 7 days before the vessel's planned arrival"
+    ],
+    "generated_from": "rewrite of A02",
+    "split": "dev"
+  },
+  {
+    "id": "B03",
+    "type": "ambiguous",
+    "question": "what's the fee to ship spare parts to any indian port except mumbai?",
+    "should_refuse": false,
+    "expected_sources": [
+      "Supplier_Terms_Harbourline_Engineering.pdf"
+    ],
+    "key_facts": [
+      "USD 180 per consignment"
+    ],
+    "generated_from": "rewrite of A03",
+    "split": "holdout"
+  },
+  {
+    "id": "B04",
+    "type": "ambiguous",
+    "question": "what discount does poseidon give for orders between 20k and 49,999 usd?",
+    "should_refuse": false,
+    "expected_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "key_facts": [
+      "6 percent for orders between USD 20,000 and USD 49,999"
+    ],
+    "generated_from": "rewrite of A04",
+    "split": "dev"
+  },
+  {
+    "id": "O01",
+    "type": "out_of_scope",
+    "question": "What is the current stock level and price for the Caterpillar 3512 engine turbocharger, as it is not listed in your 30-row spares catalogue?",
+    "should_refuse": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "generated_from": "pricing or stock for parts not in the 30-row spares catalogue; equipment models not listed in the compatible_equipment column; legal advice or contract interpretation beyond supplier terms; personal o",
+    "split": "dev"
+  },
+  {
+    "id": "O02",
+    "type": "out_of_scope",
+    "question": "Can you provide a legal interpretation of the indemnification clause in our contract with Supplier X regarding potential delivery delays?",
+    "should_refuse": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "generated_from": "pricing or stock for parts not in the 30-row spares catalogue; equipment models not listed in the compatible_equipment column; legal advice or contract interpretation beyond supplier terms; personal o",
+    "split": "dev"
+  },
+  {
+    "id": "O03",
+    "type": "out_of_scope",
+    "question": "Which supplier do you personally recommend for buying new paint for the hull, and where can we purchase it for the maintenance department?",
+    "should_refuse": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "generated_from": "pricing or stock for parts not in the 30-row spares catalogue; equipment models not listed in the compatible_equipment column; legal advice or contract interpretation beyond supplier terms; personal o",
+    "split": "dev"
+  },
+  {
+    "id": "O04",
+    "type": "out_of_scope",
+    "question": "What is the general market outlook for steel prices in the shipping industry over the next twelve months?",
+    "should_refuse": true,
+    "expected_sources": [],
+    "key_facts": [],
+    "generated_from": "pricing or stock for parts not in the 30-row spares catalogue; equipment models not listed in the compatible_equipment column; legal advice or contract interpretation beyond supplier terms; personal o",
+    "split": "holdout"
+  }
+]

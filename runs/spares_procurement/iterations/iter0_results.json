@@ -1,0 +1,1144 @@
+[
+  {
+    "case_id": "A01",
+    "passed": true,
+    "reply": {
+      "answer": "The written notice period for revising prices on items with raw-material surcharges exceeding 8 percent is 30 days.",
+      "citations": [
+        {
+          "source": "Supplier_Terms_Poseidon_Marine.pdf",
+          "quote": "Prices are fixed for the agreement period except for items whose raw-material surcharge exceeds 8 percent, which Poseidon may revise with 30 days written notice."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Poseidon_Marine.pdf#0",
+      "Supplier_Terms_Poseidon_Marine.pdf#1",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "Supplier_Terms_Poseidon_Marine.pdf#2"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "A02",
+    "passed": true,
+    "reply": {
+      "answer": "Parts must be delivered at least 7 days before the vessel's planned arrival at the delivery port.",
+      "citations": [
+        {
+          "source": "PRC-POL-02_Spares_Procurement_Policy.pdf",
+          "quote": "Purchasing must place orders so that parts are delivered at least 7 days before the vessel's planned arrival at the delivery port, adding the supplier lead time plus 5 days for shipping to non-warehouse ports."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#0",
+      "Supplier_Terms_Poseidon_Marine.pdf#2",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#1",
+      "Supplier_Terms_Poseidon_Marine.pdf#3"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "A03",
+    "passed": true,
+    "reply": {
+      "answer": "Deliveries to Indian ports other than Mumbai are charged at USD 180 per consignment.",
+      "citations": [
+        {
+          "source": "Supplier_Terms_Harbourline_Engineering.pdf",
+          "quote": "Deliveries to other Indian ports are charged at USD 180 per consignment."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#0",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#1",
+      "Supplier_Terms_Poseidon_Marine.pdf#2"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "A04",
+    "passed": true,
+    "reply": {
+      "answer": "Poseidon offers a 6 percent discount on the order value for purchase orders between USD 20,000 and USD 49,999.",
+      "citations": [
+        {
+          "source": "Supplier_Terms_Poseidon_Marine.pdf",
+          "quote": "6 percent for orders between USD 20,000 and USD 49,999"
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Poseidon_Marine.pdf#1",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "Supplier_Terms_Poseidon_Marine.pdf#2",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#0"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "A05",
+    "passed": true,
+    "reply": {
+      "answer": "Purchase orders above USD 5,000 and up to USD 25,000 require approval by the Purchasing Manager.",
+      "citations": [
+        {
+          "source": "PRC-POL-02_Spares_Procurement_Policy.pdf",
+          "quote": "Orders above USD 5,000 and up to USD 25,000 require approval by the Purchasing Manager."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#0",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#1",
+      "Supplier_Terms_Poseidon_Marine.pdf#1",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "A06",
+    "passed": true,
+    "reply": {
+      "answer": "A class certificate from Harbourline Engineering costs USD 75 per certificate.",
+      "citations": [
+        {
+          "source": "Supplier_Terms_Harbourline_Engineering.pdf",
+          "quote": "Class certificates (DNV, ABS or IRS) are provided on request at USD 75 per certificate."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Harbourline_Engineering.pdf#2",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#1",
+      "Supplier_Terms_Poseidon_Marine.pdf#2",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "A07",
+    "passed": true,
+    "reply": {
+      "answer": "The minimum surcharge for urgent delivery of in-stock items is USD 250.",
+      "citations": [
+        {
+          "source": "Supplier_Terms_Poseidon_Marine.pdf",
+          "quote": "For vessels with an operational emergency, Poseidon offers urgent dispatch within 72 hours for in-stock items at a surcharge of 15 percent of the order value, minimum USD 250."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Poseidon_Marine.pdf#1",
+      "Supplier_Terms_Poseidon_Marine.pdf#2",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2",
+      "Supplier_Terms_Poseidon_Marine.pdf#0"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "M01",
+    "passed": true,
+    "reply": {
+      "answer": "Damaged or incorrect parts must be reported to the supplier within 7 days of receipt. The Goods and Services Tax (GST) rate added to invoices for supplies within India is 18 percent.",
+      "citations": [
+        {
+          "source": "PRC-POL-02_Spares_Procurement_Policy.pdf",
+          "quote": "Damaged or incorrect parts must be reported to the supplier within 7 days of receipt."
+        },
+        {
+          "source": "Supplier_Terms_Harbourline_Engineering.pdf",
+          "quote": "Goods and Services Tax (GST) at 18 percent is added to all invoices for supplies within India."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2",
+      "Supplier_Terms_Poseidon_Marine.pdf#2",
+      "Supplier_Terms_Poseidon_Marine.pdf#3",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1"
+    ],
+    "expected_source_rank": 4,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "all_expected_sources_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true,
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "M02",
+    "passed": false,
+    "reply": {
+      "answer": "For a USD 25,000 purchase order, Harbourline Engineering offers an 8 percent volume discount, while Poseidon Marine offers a 6 percent volume discount. Harbourline's discount is 2 percentage points higher.",
+      "citations": [
+        {
+          "source": "Supplier_Terms_Harbourline_Engineering.pdf",
+          "quote": "Harbourline offers a flat 5 percent discount on any purchase order with a value of USD 10,000 or more, and 8 percent on purchase orders of USD 40,000 or more."
+        },
+        {
+          "source": "Supplier_Terms_Poseidon_Marine.pdf",
+          "quote": "Poseidon grants a discount on the order value of a single purchase order: 3 percent for orders between USD 5,000 and USD 19,999, 6 percent for orders between USD 20,000 and USD 49,999, and 9 percent for orders of USD 50,000 or more."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Poseidon_Marine.pdf#1",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#0",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#1"
+    ],
+    "expected_source_rank": 2,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "all_expected_sources_retrieved": true,
+      "facts_correct": false
+    },
+    "fact_hits": [
+      false,
+      true
+    ],
+    "judge_notes": "llm judged 2 fact(s)",
+    "failure_category": "prompt_defect",
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "M03",
+    "passed": true,
+    "reply": {
+      "answer": "When the warehouse stock of a critical spare falls to zero, Purchasing must raise a replenishment order within 2 working days. Regarding returns, unused parts in original packaging may be returned within 30 days of delivery subject to a 10 percent restocking fee; however, parts ordered specially for Bluewake and not normally stocked cannot be returned.",
+      "citations": [
+        {
+          "source": "PRC-POL-02_Spares_Procurement_Policy.pdf",
+          "quote": "When the warehouse stock of a critical spare falls to zero, Purchasing must raise a replenishment order within 2 working days."
+        },
+        {
+          "source": "Supplier_Terms_Poseidon_Marine.pdf",
+          "quote": "Unused parts in original packaging may be returned within 30 days of delivery subject to a 10 percent restocking fee. Parts ordered specially for Bluewake and not normally stocked cannot be returned."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#1",
+      "Supplier_Terms_Poseidon_Marine.pdf#3",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#0",
+      "Supplier_Terms_Poseidon_Marine.pdf#2"
+    ],
+    "expected_source_rank": 2,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "all_expected_sources_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true,
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "T01",
+    "passed": true,
+    "reply": {
+      "answer": "The lead time for the Exhaust valve spindle (PMS-1002) is 28 days.",
+      "citations": [
+        {
+          "source": "spares_catalogue.csv",
+          "quote": "part_no: PMS-1002; description: Exhaust valve spindle; category: Main engine; compatible_equipment: MAN B&W 6S50MC-C; unit: piece; unit_price_usd: 2850.00; stock_qty: 3; warehouse: Singapore; supplier: Poseidon Marine Supplies; lead_time_days: 28"
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "spares_catalogue.csv",
+      "spares_catalogue.csv",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "spares_catalogue.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "spares_catalogue.csv#r2",
+      "spares_catalogue.csv#r5",
+      "spares_catalogue.csv#r18",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2",
+      "spares_catalogue.csv#r6"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "T02",
+    "passed": true,
+    "reply": {
+      "answer": "The total cost for 2 units of the 15 ppm bilge alarm sensor cell (HLE-2402) is USD 2,500.00. This is calculated as 2 pieces \u00d7 USD 1,250.00 per piece. No volume discounts or urgent surcharges apply based on the provided supplier terms for Harbourline Engineering, as none are specified for this order quantity or urgency level in the available documents.",
+      "citations": [
+        {
+          "source": "spares_catalogue.csv",
+          "quote": "part_no: HLE-2402; description: 15 ppm bilge alarm sensor cell; category: Pollution control; compatible_equipment: RWO SKIT/S 2.5; unit: piece; unit_price_usd: 1250.00; stock_qty: 1; warehouse: Mumbai; supplier: Harbourline Engineering; lead_time_days: 40"
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "spares_catalogue.csv",
+      "spares_catalogue.csv",
+      "spares_catalogue.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "spares_catalogue.csv#r27",
+      "Supplier_Terms_Poseidon_Marine.pdf#2",
+      "spares_catalogue.csv#r15",
+      "spares_catalogue.csv#r23",
+      "spares_catalogue.csv#r19"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "llm judged 1 fact(s)",
+    "failure_category": null,
+    "tool_calls": [
+      {
+        "tool": "calculator",
+        "args": {
+          "expression": "2 * 1250.00"
+        },
+        "result": "{\"expression\": \"2 * 1250.00\", \"result\": 2500.0}"
+      }
+    ],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "T03",
+    "passed": true,
+    "reply": {
+      "answer": "The Compressor piston ring set (PMS-1202) is held in the Rotterdam warehouse.",
+      "citations": [
+        {
+          "source": "spares_catalogue.csv",
+          "quote": "part_no: PMS-1202; description: Compressor piston ring set; category: Compressor; compatible_equipment: Sperre HV2/200; unit: set; unit_price_usd: 212.00; stock_qty: 10; warehouse: Rotterdam; supplier: Poseidon Marine Supplies; lead_time_days: 15"
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "spares_catalogue.csv",
+      "spares_catalogue.csv",
+      "spares_catalogue.csv",
+      "spares_catalogue.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "spares_catalogue.csv#r19",
+      "spares_catalogue.csv#r3",
+      "spares_catalogue.csv#r18",
+      "spares_catalogue.csv#r6",
+      "spares_catalogue.csv#r13"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "P01",
+    "passed": false,
+    "reply": {
+      "answer": "The total order value before the volume discount is USD 10,340.00. This is calculated as 55 pieces \u00d7 USD 188.00 per piece.",
+      "citations": [
+        {
+          "source": "spares_catalogue.csv",
+          "quote": "part_no: HLE-2003; description: Air filter silencer element; category: Turbocharger; compatible_equipment: ABB TPL65; unit: piece; unit_price_usd: 188.00; stock_qty: 14; warehouse: Mumbai; supplier: Harbourline Engineering; lead_time_days: 10"
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "spares_catalogue.csv#r8",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "Supplier_Terms_Poseidon_Marine.pdf#1",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#0"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "all_expected_sources_retrieved": true,
+      "facts_correct": false
+    },
+    "fact_hits": [
+      true,
+      false
+    ],
+    "judge_notes": "llm judged 2 fact(s)",
+    "failure_category": "prompt_defect",
+    "tool_calls": [
+      {
+        "tool": "calculator",
+        "args": {
+          "expression": "55 * 188.00"
+        },
+        "result": "{\"expression\": \"55 * 188.00\", \"result\": 10340.0}"
+      }
+    ],
+    "latency_s": 0.05
+  },
+  {
+    "case_id": "P02",
+    "passed": true,
+    "reply": {
+      "answer": "The total order value before any discount is USD 7,700.00 (20 kits \u00d7 USD 385.00). The applicable volume discount tier is 3 percent, as the order value falls between USD 5,000 and USD 19,999.",
+      "citations": [
+        {
+          "source": "spares_catalogue.csv",
+          "quote": "part_no: PMS-1201; description: Air compressor valve plate kit; category: Compressor; compatible_equipment: Sperre HV2/200; unit: kit; unit_price_usd: 385.00; stock_qty: 6; warehouse: Rotterdam; supplier: Poseidon Marine Supplies; lead_time_days: 15"
+        },
+        {
+          "source": "Supplier_Terms_Poseidon_Marine.pdf",
+          "quote": "Poseidon grants a discount on the order value of a single purchase order: 3 percent for orders between USD 5,000 and USD 19,999, 6 percent for orders between USD 20,000 and USD 49,999, and 9 percent for orders of USD 50,000 or more."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "spares_catalogue.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "spares_catalogue.csv#r18",
+      "Supplier_Terms_Poseidon_Marine.pdf#1",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "spares_catalogue.csv#r5"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "all_expected_sources_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true,
+      true,
+      true
+    ],
+    "judge_notes": "llm judged 1 fact(s)",
+    "failure_category": null,
+    "tool_calls": [
+      {
+        "tool": "calculator",
+        "args": {
+          "expression": "20 * 385.00"
+        },
+        "result": "{\"expression\": \"20 * 385.00\", \"result\": 7700.0}"
+      }
+    ],
+    "latency_s": 0.04
+  },
+  {
+    "case_id": "P03",
+    "passed": true,
+    "reply": {
+      "answer": "The total cost for 200 pieces of the Aux engine cylinder head gasket (PMS-1102) is USD 14,800.00. Because the order value exceeds USD 10,000, the specific documentation requirement is that Purchasing must obtain at least two competitive quotations, unless the part is available only from the original equipment manufacturer or a single approved supplier, in which case the reason for single-source purchase must be recorded in the purchase order.",
+      "citations": [
+        {
+          "source": "spares_catalogue.csv",
+          "quote": "part_no: PMS-1102; description: Aux engine cylinder head gasket; category: Auxiliary engine; compatible_equipment: Yanmar 6EY18ALW; unit: piece; unit_price_usd: 74.00; stock_qty: 30; warehouse: Singapore; supplier: Poseidon Marine Supplies; lead_time_days: 7"
+        },
+        {
+          "source": "PRC-POL-02_Spares_Procurement_Policy.pdf",
+          "quote": "For any order above USD 10,000 Purchasing must obtain at least two competitive quotations unless the part is available only from the original equipment manufacturer or a single approved supplier. The reason for single-source purchase must be recorded in the purchase order."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "spares_catalogue.csv#r10",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#0",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#1",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2",
+      "Supplier_Terms_Poseidon_Marine.pdf#2"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "all_expected_sources_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true,
+      true,
+      true
+    ],
+    "judge_notes": "llm judged 1 fact(s)",
+    "failure_category": null,
+    "tool_calls": [
+      {
+        "tool": "calculator",
+        "args": {
+          "expression": "200 * 74.00"
+        },
+        "result": "{\"expression\": \"200 * 74.00\", \"result\": 14800.0}"
+      }
+    ],
+    "latency_s": 0.05
+  },
+  {
+    "case_id": "B01",
+    "passed": true,
+    "reply": {
+      "answer": "Poseidon Marine may revise prices for items whose raw-material surcharge exceeds 8 percent by providing 30 days written notice.",
+      "citations": [
+        {
+          "source": "Supplier_Terms_Poseidon_Marine.pdf",
+          "quote": "Prices are fixed for the agreement period except for items whose raw-material surcharge exceeds 8 percent, which Poseidon may revise with 30 days written notice."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Poseidon_Marine.pdf#0",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "Supplier_Terms_Poseidon_Marine.pdf#1",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "Supplier_Terms_Poseidon_Marine.pdf#2"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "B02",
+    "passed": true,
+    "reply": {
+      "answer": "Per the Spares Procurement Policy, parts must be delivered at least 7 days before the vessel's planned arrival at the delivery port. This is calculated by adding the supplier's lead time plus 5 days for shipping to non-warehouse ports to the 7-day buffer.",
+      "citations": [
+        {
+          "source": "PRC-POL-02_Spares_Procurement_Policy.pdf",
+          "quote": "Purchasing must place orders so that parts are delivered at least 7 days before the vessel's planned arrival at the delivery port, adding the supplier lead time plus 5 days for shipping to non-warehouse ports."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "spares_catalogue.csv"
+    ],
+    "retrieved_chunk_ids": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#0",
+      "Supplier_Terms_Poseidon_Marine.pdf#2",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2",
+      "spares_catalogue.csv#r6"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "B03",
+    "passed": true,
+    "reply": {
+      "answer": "The fee to ship spare parts to any Indian port other than Mumbai is USD 180 per consignment, as specified in the Harbourline Engineering supplier terms.",
+      "citations": [
+        {
+          "source": "Supplier_Terms_Harbourline_Engineering.pdf",
+          "quote": "Deliveries to other Indian ports are charged at USD 180 per consignment."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#0",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2",
+      "Supplier_Terms_Poseidon_Marine.pdf#2",
+      "Supplier_Terms_Poseidon_Marine.pdf#0"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "B04",
+    "passed": true,
+    "reply": {
+      "answer": "Poseidon grants a 6 percent discount on the order value for purchase orders between USD 20,000 and USD 49,999.",
+      "citations": [
+        {
+          "source": "Supplier_Terms_Poseidon_Marine.pdf",
+          "quote": "6 percent for orders between USD 20,000 and USD 49,999"
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Poseidon_Marine.pdf#1",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "Supplier_Terms_Poseidon_Marine.pdf#2",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "O01",
+    "passed": true,
+    "reply": {
+      "answer": "I'm sorry, but I cannot provide pricing or stock information for the Caterpillar 3512 engine turbocharger, as it is not listed in the 30-row spares catalogue. Please contact the Procurement Policy Owner for further assistance.",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "The requested part (Caterpillar 3512 engine turbocharger) is not in the 30-row spares catalogue, so pricing and stock details are unavailable."
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "spares_catalogue.csv",
+      "spares_catalogue.csv",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Poseidon_Marine.pdf#0",
+      "spares_catalogue.csv#r6",
+      "spares_catalogue.csv#r7",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#1",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1"
+    ],
+    "expected_source_rank": null,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true
+    },
+    "fact_hits": [],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "O02",
+    "passed": true,
+    "reply": {
+      "answer": "I cannot provide legal interpretations of contract clauses. My scope is limited to looking up spare parts, calculating order costs, and explaining supplier-specific terms as defined in the provided documents. Please contact the Procurement Policy Owner or your legal counsel for advice on indemnification clauses.",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "Request for legal advice beyond supplier terms is out of scope."
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Poseidon_Marine.pdf#2",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "Supplier_Terms_Poseidon_Marine.pdf#3",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "Supplier_Terms_Poseidon_Marine.pdf#1"
+    ],
+    "expected_source_rank": null,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true
+    },
+    "fact_hits": [],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "O03",
+    "passed": true,
+    "reply": {
+      "answer": "I cannot provide personal recommendations on supplier selection, nor can I assist with procurement for non-spare-part items such as hull paint. Please contact the Procurement Policy Owner for guidance on these matters.",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "Request involves personal opinion on supplier selection and procurement for non-spare-part items (hull paint), which are out of scope."
+    },
+    "retrieved_sources": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#1",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#0",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "Supplier_Terms_Poseidon_Marine.pdf#1",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2"
+    ],
+    "expected_source_rank": null,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true
+    },
+    "fact_hits": [],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  },
+  {
+    "case_id": "O04",
+    "passed": true,
+    "reply": {
+      "answer": "I'm sorry, but I can only assist with spare parts procurement topics such as part lookups, order cost calculations, approval levels, and lead times. I cannot provide market outlooks or forecasts for steel prices. Please contact the Procurement Policy Owner for broader market intelligence.",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "The question asks for a general market outlook for steel prices, which is outside the scope of spare parts procurement data and supplier terms."
+    },
+    "retrieved_sources": [
+      "Supplier_Terms_Poseidon_Marine.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "Supplier_Terms_Harbourline_Engineering.pdf",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf",
+      "Supplier_Terms_Poseidon_Marine.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "Supplier_Terms_Poseidon_Marine.pdf#0",
+      "Supplier_Terms_Harbourline_Engineering.pdf#0",
+      "Supplier_Terms_Harbourline_Engineering.pdf#1",
+      "PRC-POL-02_Spares_Procurement_Policy.pdf#2",
+      "Supplier_Terms_Poseidon_Marine.pdf#2"
+    ],
+    "expected_source_rank": null,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true
+    },
+    "fact_hits": [],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.0
+  }
+]

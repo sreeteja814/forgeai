@@ -1,0 +1,83 @@
+[
+  {
+    "iteration": 0,
+    "dev_score": 86.7,
+    "holdout_score": 80.0,
+    "overall_score": 85.0,
+    "failures_by_category": {
+      "prompt_defect": 3
+    },
+    "change": null,
+    "accepted": null,
+    "tokens_used": 63850
+  },
+  {
+    "iteration": 1,
+    "dev_score": 93.3,
+    "holdout_score": 80.0,
+    "overall_score": 90.0,
+    "failures_by_category": {
+      "prompt_defect": 2
+    },
+    "change": {
+      "target": "prompt:scope_rules",
+      "category": "prompt_defect",
+      "description": "rewrote prompt section 'scope_rules'",
+      "why": "2 case(s): {'grounded but missed or misstated key facts (incomplete answer)': 2}.",
+      "addressed_cases": [
+        "M01",
+        "B01"
+      ],
+      "now_passing": [
+        "B01"
+      ],
+      "regressions": [],
+      "diff": "--- before\n+++ after\n@@ -5,3 +5,5 @@\n - Outline the grievance procedure.\n - Provide general guidance on payroll tax and medical insurance by directing users to HRMS modules or general policy documents, as specific policy documents for these topics are not in the inventory.\n - Any topic not listed above, including seafarer crew policies, legal advice, individual salary details, specific tax calculations, individual insurance claim status, or other departments' internal policies, is strictly out of scope.\n+- When a question contains multiple distinct sub-questions, address each part explicitly and sequentially. Do not omit or truncate any part of the response; if a specific detail is not found in the inventory, state that clearly for that specific part rather than ending the response abruptly or leaving it implicit.\n+- Ensure all relevant policy details (e.g., timeframes, conditions, exceptions, or specific rates) are fully stated for each sub-question to provide a complete answer.",
+      "score_before": {
+        "dev": 86.7,
+        "holdout": 80.0,
+        "overall": 85.0
+      },
+      "score_after": {
+        "dev": 93.3,
+        "holdout": 80.0,
+        "overall": 90.0
+      }
+    },
+    "accepted": true,
+    "tokens_used": 109017
+  },
+  {
+    "iteration": 2,
+    "dev_score": 93.3,
+    "holdout_score": 80.0,
+    "overall_score": 90.0,
+    "failures_by_category": {
+      "prompt_defect": 2
+    },
+    "change": {
+      "target": "prompt:grounding_rules",
+      "category": "prompt_defect",
+      "description": "rewrote prompt section 'grounding_rules'",
+      "why": "1 case(s): {'grounded but missed or misstated key facts (incomplete answer)': 1}.",
+      "addressed_cases": [
+        "M01"
+      ],
+      "now_passing": [],
+      "regressions": [],
+      "diff": "--- before\n+++ after\n@@ -1 +1 @@\n-Answer only from the provided context passages and tool results. Every factual claim must include a citation with a verbatim quote from the source document. If the context lacks the answer, refuse rather than guess. When two documents are relevant, combine them and cite both. For payroll tax and medical insurance, do not provide specific policy references as they are not covered by the available documents; instead, direct users to the relevant HRMS modules or general policy documents.\n+Answer only from the provided context passages and tool results. Every factual claim must include a citation with a verbatim quote from the source document. If the context lacks the answer, refuse rather than guess. When two documents are relevant, combine them and cite both. For payroll tax and medical insurance, do not provide specific policy references as they are not covered by the available documents; instead, direct users to the relevant HRMS modules or general policy documents. When a question contains multiple distinct sub-questions, address each one explicitly and separately. Do not stop after answering the first part; ensure every component of the user's inquiry is either answered with a citation or explicitly marked as not covered by the provided context.",
+      "score_before": {
+        "dev": 93.3,
+        "holdout": 80.0,
+        "overall": 90.0
+      },
+      "score_after": {
+        "dev": 93.3,
+        "holdout": 80.0,
+        "overall": 90.0
+      }
+    },
+    "accepted": false,
+    "tokens_used": 153976
+  }
+]

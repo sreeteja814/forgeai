@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "case": "A01",
+      "accepts_correct": true,
+      "rejects_corrupted": true
+    },
+    {
+      "case": "A02",
+      "accepts_correct": true,
+      "rejects_corrupted": true
+    },
+    {
+      "case": "A03",
+      "accepts_correct": true,
+      "rejects_corrupted": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "iteration": 0,
+    "dev_score": 88.2,
+    "holdout_score": 100.0,
+    "overall_score": 91.7,
+    "failures_by_category": {
+      "prompt_defect": 2
+    },
+    "change": null,
+    "accepted": null,
+    "tokens_used": 0
+  },
+  {
+    "iteration": 1,
+    "dev_score": 88.2,
+    "holdout_score": 100.0,
+    "overall_score": 91.7,
+    "failures_by_category": {
+      "prompt_defect": 2
+    },
+    "change": {
+      "description": "rewrote prompt section 'scope_rules'",
+      "category": "prompt_defect",
+      "stopped": "aborted: API limit reached (Groq DAILY limit reached for qwen/qwen3.8-27b. Wait for the reset, use another model (FORGE_MODEL / FORGE_JUDGE_MODEL) o)"
+    },
+    "accepted": null,
+    "tokens_used": 0
+  }
+]
