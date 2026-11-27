@@ -20,11 +20,45 @@
       "prompt_defect": 2
     },
     "change": {
+      "target": "prompt:scope_rules",
+      "category": "prompt_defect",
       "description": "rewrote prompt section 'scope_rules'",
+      "why": "2 case(s): {'grounded but missed or misstated key facts (incomplete answer)': 2}.",
+      "addressed_cases": [
+        "M02",
+        "P01"
+      ],
+      "now_passing": [],
+      "regressions": [],
+      "diff": "--- before\n+++ after\n@@ -1,7 +1,7 @@\n - Look up spare parts by part number, name, or equipment model within the 30-row spares catalogue.\n - Provide part details including price, stock availability, warehouse location, supplier, and lead time.\n-- Calculate order costs, applying volume discounts and urgent surcharges as defined in supplier terms or procurement policy.\n+- Calculate order costs, applying volume discounts and urgent surcharges as defined in supplier terms or procurement policy. When calculating totals, explicitly state the unit price, quantity, and the resulting pre-discount total to ensure all key facts are present.\n - Determine the purchase order approval level based on total order value and policy thresholds.\n - Calculate order deadlines based on today's date and the specified lead time.\n-- Explain supplier-specific terms and conditions, such as currency requirements and delivery charges.\n+- Explain supplier-specific terms and conditions, such as currency requirements and delivery charges. When comparing suppliers, explicitly state the specific discount rates or terms for each supplier involved to ensure a complete comparison.\n - Any request outside these specific topics is out of scope.",
+      "score_before": {
+        "dev": 88.2,
+        "holdout": 100.0,
+        "overall": 91.7
+      },
+      "score_after": {
+        "dev": 88.2,
+        "holdout": 100.0,
+        "overall": 91.7
+      }
+    },
+    "accepted": false,
+    "tokens_used": 49329
+  },
+  {
+    "iteration": 2,
+    "dev_score": 88.2,
+    "holdout_score": 100.0,
+    "overall_score": 91.7,
+    "failures_by_category": {
+      "prompt_defect": 2
+    },
+    "change": {
+      "description": "rewrote prompt section 'grounding_rules'",
       "category": "prompt_defect",
       "stopped": "aborted: API limit reached (Groq DAILY limit reached for qwen/qwen3.8-27b. Wait for the reset, use another model (FORGE_MODEL / FORGE_JUDGE_MODEL) o)"
     },
     "accepted": null,
-    "tokens_used": 0
+    "tokens_used": 88840
   }
 ]

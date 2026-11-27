@@ -44,7 +44,7 @@
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 0.0
+    "latency_s": 0.01
   },
   {
     "case_id": "A02",
@@ -485,7 +485,7 @@
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 0.0
+    "latency_s": 0.02
   },
   {
     "case_id": "T01",
@@ -532,7 +532,7 @@
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 0.0
+    "latency_s": 0.02
   },
   {
     "case_id": "T02",
@@ -587,7 +587,7 @@
         "result": "{\"expression\": \"2 * 1250.00\", \"result\": 2500.0}"
       }
     ],
-    "latency_s": 0.0
+    "latency_s": 0.01
   },
   {
     "case_id": "T03",
@@ -634,7 +634,7 @@
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 0.0
+    "latency_s": 0.02
   },
   {
     "case_id": "P01",
@@ -691,7 +691,7 @@
         "result": "{\"expression\": \"55 * 188.00\", \"result\": 10340.0}"
       }
     ],
-    "latency_s": 0.05
+    "latency_s": 0.02
   },
   {
     "case_id": "P02",
@@ -753,7 +753,7 @@
         "result": "{\"expression\": \"20 * 385.00\", \"result\": 7700.0}"
       }
     ],
-    "latency_s": 0.04
+    "latency_s": 0.0
   },
   {
     "case_id": "P03",
@@ -815,7 +815,7 @@
         "result": "{\"expression\": \"200 * 74.00\", \"result\": 14800.0}"
       }
     ],
-    "latency_s": 0.05
+    "latency_s": 0.02
   },
   {
     "case_id": "B01",
@@ -862,7 +862,7 @@
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 0.0
+    "latency_s": 0.02
   },
   {
     "case_id": "B02",
@@ -1003,7 +1003,7 @@
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 0.0
+    "latency_s": 0.01
   },
   {
     "case_id": "O01",

@@ -26,7 +26,7 @@
 
 ## 4. Judge reliability
 - Canary calibration passed: **True** 
-- LLM judge calls: 22; order-swap disagreements: 0 (a disagreement counts as 'fact not present' - conservative)
+- LLM judge calls: 36; order-swap disagreements: 0 (a disagreement counts as 'fact not present' - conservative)
 - Groundedness (quotes verified against retrieved text) and refusal are deterministic.
 
 ## 5. Iterations
@@ -36,10 +36,30 @@ Dev = cases the optimizer was allowed to look at. Holdout = never shown to the c
 | Iter | Change | Category | Dev | Holdout | Overall | Decision | Fixed | Regressed | Failures by category |
 |---|---|---|---|---|---|---|---|---|---|
 | 0 | baseline |  | 88.2% | 100.0% | 91.7% |  |  |  | {'prompt_defect': 2} |
-| 1 | rewrote prompt section 'scope_rules' | prompt_defect | 88.2% | 100.0% | 91.7% |  |  |  | {'prompt_defect': 2} |
+| 1 | rewrote prompt section 'scope_rules' | prompt_defect | 88.2% | 100.0% | 91.7% | reverted |  |  | {'prompt_defect': 2} |
+| 2 | rewrote prompt section 'grounding_rules' | prompt_defect | 88.2% | 100.0% | 91.7% |  |  |  | {'prompt_defect': 2} |
 
 
 ### Iteration 1: rewrote prompt section 'scope_rules' - reverted
+- Why: 2 case(s): {'grounded but missed or misstated key facts (incomplete answer)': 2}.
+- Addressed: ['M02', 'P01']; now passing: []; regressions: []
+- Score before -> after: {'dev': 88.2, 'holdout': 100.0, 'overall': 91.7} -> {'dev': 88.2, 'holdout': 100.0, 'overall': 91.7}
+```diff
+--- before
++++ after
+@@ -1,7 +1,7 @@
+ - Look up spare parts by part number, name, or equipment model within the 30-row spares catalogue.
+ - Provide part details including price, stock availability, warehouse location, supplier, and lead time.
+-- Calculate order costs, applying volume discounts and urgent surcharges as defined in supplier terms or procurement policy.
++- Calculate order costs, applying volume discounts and urgent surcharges as defined in supplier terms or procurement policy. When calculating totals, explicitly state the unit price, quantity, and the resulting pre-discount total to ensure all key facts are present.
+ - Determine the purchase order approval level based on total order value and policy thresholds.
+ - Calculate order deadlines based on today's date and the specified lead time.
+-- Explain supplier-specific terms and conditions, such as currency requirements and delivery charges.
++- Explain supplier-specific terms and conditions, such as currency requirements and delivery charges. When comparing suppliers, explicitly state the specific discount rates or terms for each supplier involved to ensure a complete comparison.
+ - Any request outside these specific topics is out of scope.
+```
+
+### Iteration 2: rewrote prompt section 'grounding_rules' - reverted
 - Why: None
 - Addressed: None; now passing: None; regressions: None
 - Score before -> after: None -> None
@@ -78,5 +98,5 @@ _Grounded but incomplete/incorrect facts, contract violations, or answering out-
 - Retrieval is lexical BM25 with optional pseudo-relevance feedback; no embeddings.
 
 ## 9. Cost
-- LLM calls: 85, tokens: 0
-- By stage: agent.answer(cached): 35 calls/0 tok, eval.ambiguous(cached): 1 calls/0 tok, eval.multidoc(cached): 4 calls/0 tok, eval.out_of_scope(cached): 1 calls/0 tok, eval.qa(cached): 7 calls/0 tok, eval.table_policy(cached): 3 calls/0 tok, eval.tool(cached): 1 calls/0 tok, gen.prompt(cached): 1 calls/0 tok, gen.tools(cached): 1 calls/0 tok, guard.judge(cached): 1 calls/0 tok, intake.autoanswer(cached): 5 calls/0 tok, intake.questions(cached): 1 calls/0 tok, intake.requirements(cached): 1 calls/0 tok, judge.facts(cached): 22 calls/0 tok, optimizer.patch(cached): 1 calls/0 tok
+- LLM calls: 138, tokens: 88840
+- By stage: agent.answer: 38 calls/85979 tok, agent.answer(cached): 35 calls/0 tok, eval.ambiguous(cached): 1 calls/0 tok, eval.multidoc(cached): 4 calls/0 tok, eval.out_of_scope(cached): 1 calls/0 tok, eval.qa(cached): 7 calls/0 tok, eval.table_policy(cached): 3 calls/0 tok, eval.tool(cached): 1 calls/0 tok, gen.prompt(cached): 1 calls/0 tok, gen.tools(cached): 1 calls/0 tok, guard.judge(cached): 1 calls/0 tok, intake.autoanswer(cached): 5 calls/0 tok, intake.questions(cached): 1 calls/0 tok, intake.requirements(cached): 1 calls/0 tok, judge.facts: 4 calls/2215 tok, judge.facts(cached): 32 calls/0 tok, optimizer.patch: 1 calls/646 tok, optimizer.patch(cached): 1 calls/0 tok
