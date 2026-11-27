@@ -3,19 +3,11 @@
     "case_id": "A01",
     "passed": true,
     "reply": {
-      "answer": "HR will acknowledge a formal grievance within 2 working days and aim to resolve it within 30 days. If you are not satisfied with the outcome, you may appeal to the Head of Human Resources within 10 working days of receiving the decision. The appeal decision is final.",
+      "answer": "HR will acknowledge a formal grievance within 2 working days.",
       "citations": [
         {
           "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-          "quote": "HR will acknowledge a formal grievance within 2 working days and aim to resolve it within 30 days."
-        },
-        {
-          "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-          "quote": "If the employee is not satisfied with the outcome of a formal grievance, they may appeal to the Head of Human Resources within 10 working days of receiving the decision."
-        },
-        {
-          "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-          "quote": "The appeal decision is final."
+          "quote": "HR will acknowledge a formal grievance within 2 working days"
         }
       ],
       "refused": false,
@@ -24,12 +16,14 @@
     "retrieved_sources": [
       "HR-POL-07_Code_of_Conduct_Grievance.pdf",
       "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf"
     ],
     "retrieved_chunk_ids": [
       "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
       "HR-POL-07_Code_of_Conduct_Grievance.pdf#2",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf#0"
+      "HR-POL-01_Leave_Policy.pdf#3",
+      "HR-POL-01_Leave_Policy.pdf#2"
     ],
     "expected_source_rank": 1,
     "checks": {
@@ -43,27 +37,22 @@
       "facts_correct": true
     },
     "fact_hits": [
-      true,
       true
     ],
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 1.64
+    "latency_s": 0.02
   },
   {
     "case_id": "A02",
     "passed": true,
     "reply": {
-      "answer": "The daily allowance (per diem) for domestic travel within India is INR 1,200 per day. If meals are provided by the hotel or the host, the per diem is reduced by 30 percent for that day.",
+      "answer": "The daily allowance for domestic travel within India is INR\u202f1,200 per day.",
       "citations": [
         {
           "source": "HR-POL-04_Travel_Expense_Policy.pdf",
           "quote": "Domestic per diem is INR 1,200 per day for travel within India."
-        },
-        {
-          "source": "HR-POL-04_Travel_Expense_Policy.pdf",
-          "quote": "When meals are provided by the hotel or the host, the per diem is reduced by 30 percent for that day."
         }
       ],
       "refused": false,
@@ -79,7 +68,7 @@
       "HR-POL-04_Travel_Expense_Policy.pdf#1",
       "HR-POL-04_Travel_Expense_Policy.pdf#0",
       "HR-POL-04_Travel_Expense_Policy.pdf#2",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf#0"
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#1"
     ],
     "expected_source_rank": 1,
     "checks": {
@@ -93,31 +82,22 @@
       "facts_correct": true
     },
     "fact_hits": [
-      true,
       true
     ],
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 28.77
+    "latency_s": 0.02
   },
   {
     "case_id": "A03",
     "passed": true,
     "reply": {
-      "answer": "You can take up to 2 consecutive days of sick leave without a medical certificate; any sick leave exceeding 2 consecutive days requires a medical certificate from a registered medical practitioner, which must be uploaded to HRMS within 3 working days of returning to work. Regarding casual leave, you are entitled to 6 days per calendar year for personal matters. Casual leave cannot be combined with annual leave, cannot exceed 2 consecutive days, and lapses at the end of the calendar year.",
+      "answer": "Employees are entitled to 12 days of paid sick leave per calendar year.",
       "citations": [
         {
           "source": "HR-POL-01_Leave_Policy.pdf",
-          "quote": "Sick leave of more than 2 consecutive days requires a medical certificate from a registered medical practitioner, uploaded to HRMS within 3 working days of returning to work."
-        },
-        {
-          "source": "HR-POL-01_Leave_Policy.pdf",
-          "quote": "Employees receive 6 days of casual leave per calendar year for personal matters."
-        },
-        {
-          "source": "HR-POL-01_Leave_Policy.pdf",
-          "quote": "Casual leave cannot be combined with annual leave and cannot exceed 2 consecutive days. Casual leave lapses at the end of the calendar year."
+          "quote": "Employees are entitled to 12 days of paid sick leave per calendar year."
         }
       ],
       "refused": false,
@@ -132,8 +112,8 @@
     "retrieved_chunk_ids": [
       "HR-POL-01_Leave_Policy.pdf#1",
       "HR-POL-01_Leave_Policy.pdf#2",
-      "HR-POL-01_Leave_Policy.pdf#3",
-      "HR-POL-01_Leave_Policy.pdf#0"
+      "HR-POL-01_Leave_Policy.pdf#0",
+      "HR-POL-01_Leave_Policy.pdf#3"
     ],
     "expected_source_rank": 1,
     "checks": {
@@ -147,28 +127,22 @@
       "facts_correct": true
     },
     "fact_hits": [
-      true,
-      true,
       true
     ],
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 10.45
+    "latency_s": 3.77
   },
   {
     "case_id": "A04",
     "passed": true,
     "reply": {
-      "answer": "Standard working hours for shore office employees are 9:30 am to 6:00 pm, Monday to Friday, with a 45-minute lunch break. For flexible timing, employees may start between 8:30 am and 10:30 am, provided they complete 8 hours and 30 minutes in the office each day. (Source: HR-POL-07, Version 1.4)",
+      "answer": "Standard working hours at shore offices are 9:30\u202fam to 6:00\u202fpm, Monday to Friday, with a 45\u2011minute lunch break.",
       "citations": [
         {
           "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
           "quote": "Standard working hours at shore offices are 9:30 am to 6:00 pm, Monday to Friday, with a 45-minute lunch break."
-        },
-        {
-          "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-          "quote": "Employees may use flexible timing by starting between 8:30 am and 10:30 am, provided they complete 8 hours and 30 minutes in the office each day."
         }
       ],
       "refused": false,
@@ -198,25 +172,22 @@
       "facts_correct": true
     },
     "fact_hits": [
-      true,
-      true,
-      true,
       true
     ],
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 14.34
+    "latency_s": 1.65
   },
   {
     "case_id": "A05",
     "passed": true,
     "reply": {
-      "answer": "The hotel accommodation limit per night for an employee in grade E3 staying in Mumbai is INR 7,500. This is because Mumbai is classified as a metro city, and the limit for grades E1 to E4 in metro cities is INR 7,500 per night.",
+      "answer": "The maximum hotel limit per night for a grade\u202fE3 employee in Mumbai is INR\u202f7,500.",
       "citations": [
         {
           "source": "HR-POL-04_Travel_Expense_Policy.pdf",
-          "quote": "Hotel limits per night are: metro cities (Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Hyderabad) INR 7,500 for grades E1 to E4 and INR 11,000 for grade E5 and above;"
+          "quote": "Hotel limits per night are: metro cities (Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Hyderabad) INR 7,500 for grades E1 to E4"
         }
       ],
       "refused": false,
@@ -224,15 +195,15 @@
     },
     "retrieved_sources": [
       "HR-POL-04_Travel_Expense_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf",
       "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-      "HR-POL-04_Travel_Expense_Policy.pdf",
       "HR-POL-04_Travel_Expense_Policy.pdf"
     ],
     "retrieved_chunk_ids": [
       "HR-POL-04_Travel_Expense_Policy.pdf#1",
+      "HR-POL-01_Leave_Policy.pdf#0",
       "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
-      "HR-POL-04_Travel_Expense_Policy.pdf#3",
-      "HR-POL-04_Travel_Expense_Policy.pdf#0"
+      "HR-POL-04_Travel_Expense_Policy.pdf#3"
     ],
     "expected_source_rank": 1,
     "checks": {
@@ -246,19 +217,18 @@
       "facts_correct": true
     },
     "fact_hits": [
-      true,
       true
     ],
-    "judge_notes": "llm judged 1 fact(s)",
+    "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 13.71
+    "latency_s": 1.72
   },
   {
     "case_id": "A06",
     "passed": true,
     "reply": {
-      "answer": "You are entitled to 26 weeks of paid maternity leave for your first child. To qualify, you must have at least 80 days of service in the preceding 12 months. This is outlined in the Leave Policy (HR-POL-01, Version 3.2).",
+      "answer": "A female employee is entitled to 26 weeks of paid maternity leave for her first child.",
       "citations": [
         {
           "source": "HR-POL-01_Leave_Policy.pdf",
@@ -276,6 +246,51 @@
     ],
     "retrieved_chunk_ids": [
       "HR-POL-01_Leave_Policy.pdf#2",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
+      "HR-POL-01_Leave_Policy.pdf#3",
+      "HR-POL-01_Leave_Policy.pdf#1"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 1.84
+  },
+  {
+    "case_id": "A07",
+    "passed": true,
+    "reply": {
+      "answer": "The maximum value of a gift an employee can accept from a supplier is INR\u202f2,000.",
+      "citations": [
+        {
+          "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+          "quote": "Employees must not accept gifts from suppliers, agents or customers worth more than INR 2,000."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
       "HR-POL-07_Code_of_Conduct_Grievance.pdf#0",
       "HR-POL-01_Leave_Policy.pdf#0",
       "HR-POL-01_Leave_Policy.pdf#1"
@@ -292,70 +307,22 @@
       "facts_correct": true
     },
     "fact_hits": [
-      true,
       true
     ],
-    "judge_notes": "",
+    "judge_notes": "llm judged 1 fact(s)",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 8.9
-  },
-  {
-    "case_id": "A07",
-    "passed": true,
-    "reply": {
-      "answer": "Employees must not accept gifts from suppliers, agents, or customers worth more than INR 2,000. If a gift exceeds this value, it must be declared to the Compliance team within 5 working days and will either be returned or donated.",
-      "citations": [
-        {
-          "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-          "quote": "Employees must not accept gifts from suppliers, agents or customers worth more than INR 2,000."
-        },
-        {
-          "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-          "quote": "Any gift above this value must be declared to the Compliance team within 5 working days and will either be returned or donated."
-        }
-      ],
-      "refused": false,
-      "refusal_reason": null
-    },
-    "retrieved_sources": [
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
-    ],
-    "retrieved_chunk_ids": [
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf#0"
-    ],
-    "expected_source_rank": 1,
-    "checks": {
-      "contract_ok": true,
-      "refusal_correct": true,
-      "has_citation": true,
-      "citations_valid": true,
-      "grounded": true,
-      "expected_source_cited": true,
-      "expected_source_retrieved": true,
-      "facts_correct": true
-    },
-    "fact_hits": [
-      true,
-      true,
-      true
-    ],
-    "judge_notes": "",
-    "failure_category": null,
-    "tool_calls": [],
-    "latency_s": 8.29
+    "latency_s": 3.62
   },
   {
     "case_id": "A08",
     "passed": true,
     "reply": {
-      "answer": "For international business travel, you must obtain approval from both the department head and the Chief Operating Officer. The approval must be submitted at least 14 days before departure, unless the travel is for urgent vessel attendance. This is outlined in the Travel and Expense Policy (HR-POL-04, Version 2.0).",
+      "answer": "International travel must be pre\u2011approved at least 14 days before departure by the department head and the Chief Operating Officer.",
       "citations": [
         {
           "source": "HR-POL-04_Travel_Expense_Policy.pdf",
-          "quote": "International travel requires approval from the department head and the Chief Operating Officer, submitted at least 14 days before departure except in the case of urgent vessel attendance."
+          "quote": "International travel requires approval from the department head and the Chief Operating Officer, submitted at least 14 days before departure"
         }
       ],
       "refused": false,
@@ -363,123 +330,12 @@
     },
     "retrieved_sources": [
       "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-01_Leave_Policy.pdf"
-    ],
-    "retrieved_chunk_ids": [
-      "HR-POL-04_Travel_Expense_Policy.pdf#0",
-      "HR-POL-04_Travel_Expense_Policy.pdf#1",
-      "HR-POL-04_Travel_Expense_Policy.pdf#2",
-      "HR-POL-01_Leave_Policy.pdf#0"
-    ],
-    "expected_source_rank": 1,
-    "checks": {
-      "contract_ok": true,
-      "refusal_correct": true,
-      "has_citation": true,
-      "citations_valid": true,
-      "grounded": true,
-      "expected_source_cited": true,
-      "expected_source_retrieved": true,
-      "facts_correct": true
-    },
-    "fact_hits": [
-      true,
-      true
-    ],
-    "judge_notes": "",
-    "failure_category": null,
-    "tool_calls": [],
-    "latency_s": 0.54
-  },
-  {
-    "case_id": "A09",
-    "passed": true,
-    "reply": {
-      "answer": "For annual leave of up to 3 days, you must apply at least 7 calendar days in advance through the HRMS portal. For leave exceeding 3 consecutive days, you must apply at least 21 calendar days in advance and obtain approval from both your reporting manager and the department head. Note that during the financial year-end closing period (25 March to 10 April), annual leave for Finance and Accounts staff is granted only in exceptional circumstances.",
-      "citations": [
-        {
-          "source": "HR-POL-01_Leave_Policy.pdf",
-          "quote": "Annual leave of up to 3 days must be applied for at least 7 calendar days in advance through the HRMS portal."
-        },
-        {
-          "source": "HR-POL-01_Leave_Policy.pdf",
-          "quote": "Leave of more than 3 consecutive days must be applied for at least 21 calendar days in advance and requires approval from both the reporting manager and the department head."
-        },
-        {
-          "source": "HR-POL-01_Leave_Policy.pdf",
-          "quote": "During the financial year-end closing period (25 March to 10 April) annual leave for Finance and Accounts staff is granted only in exceptional circumstances."
-        }
-      ],
-      "refused": false,
-      "refusal_reason": null
-    },
-    "retrieved_sources": [
-      "HR-POL-01_Leave_Policy.pdf",
-      "HR-POL-01_Leave_Policy.pdf",
-      "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-01_Leave_Policy.pdf"
-    ],
-    "retrieved_chunk_ids": [
-      "HR-POL-01_Leave_Policy.pdf#0",
-      "HR-POL-01_Leave_Policy.pdf#1",
-      "HR-POL-04_Travel_Expense_Policy.pdf#0",
-      "HR-POL-01_Leave_Policy.pdf#2"
-    ],
-    "expected_source_rank": 1,
-    "checks": {
-      "contract_ok": true,
-      "refusal_correct": true,
-      "has_citation": true,
-      "citations_valid": true,
-      "grounded": true,
-      "expected_source_cited": true,
-      "expected_source_retrieved": true,
-      "facts_correct": true
-    },
-    "fact_hits": [
-      true,
-      true,
-      true
-    ],
-    "judge_notes": "",
-    "failure_category": null,
-    "tool_calls": [],
-    "latency_s": 18.11
-  },
-  {
-    "case_id": "M01",
-    "passed": false,
-    "reply": {
-      "answer": "No, your unused casual leave from the previous year will not be available to you because casual leave lapses at the end of the calendar year. Regarding your business trip, the policy does not explicitly list laundry services as a reimbursable expense; it only specifies reimbursement for air travel, local conveyance (taxi, app-cab, personal car/two-wheeler), and general expenses with receipts for items above INR 500. You should check if laundry falls under general miscellaneous expenses in the HRMS claim form, but it is not explicitly guaranteed by the provided policy text.",
-      "citations": [
-        {
-          "source": "HR-POL-01_Leave_Policy.pdf",
-          "quote": "Casual leave lapses at the end of the calendar year."
-        },
-        {
-          "source": "HR-POL-04_Travel_Expense_Policy.pdf",
-          "quote": "Local taxi and app-cab fares for business purposes are reimbursed at actuals with receipts."
-        },
-        {
-          "source": "HR-POL-04_Travel_Expense_Policy.pdf",
-          "quote": "Expense claims must be submitted in HRMS within 15 days of returning from travel, with original receipts for every item above INR 500."
-        }
-      ],
-      "refused": false,
-      "refusal_reason": null
-    },
-    "retrieved_sources": [
-      "HR-POL-01_Leave_Policy.pdf",
-      "HR-POL-01_Leave_Policy.pdf",
       "HR-POL-04_Travel_Expense_Policy.pdf",
       "HR-POL-04_Travel_Expense_Policy.pdf"
     ],
     "retrieved_chunk_ids": [
-      "HR-POL-01_Leave_Policy.pdf#2",
-      "HR-POL-01_Leave_Policy.pdf#1",
       "HR-POL-04_Travel_Expense_Policy.pdf#0",
+      "HR-POL-04_Travel_Expense_Policy.pdf#1",
       "HR-POL-04_Travel_Expense_Policy.pdf#2"
     ],
     "expected_source_rank": 1,
@@ -491,47 +347,42 @@
       "grounded": true,
       "expected_source_cited": true,
       "expected_source_retrieved": true,
-      "facts_correct": false
+      "facts_correct": true
     },
     "fact_hits": [
-      false,
       true,
-      false
+      true
     ],
-    "judge_notes": "llm judged 2 fact(s)",
-    "failure_category": "prompt_defect",
+    "judge_notes": "",
+    "failure_category": null,
     "tool_calls": [],
-    "latency_s": 15.86
+    "latency_s": 0.02
   },
   {
-    "case_id": "M02",
+    "case_id": "A09",
     "passed": true,
     "reply": {
-      "answer": "For 5 days of annual leave, you must apply at least 21 calendar days in advance, as leave of more than 3 consecutive days requires this lead time and approval from both your reporting manager and department head. If you are unsatisfied with the outcome of a formal grievance, you may appeal to the Head of Human Resources within 10 working days of receiving the decision.",
+      "answer": "An employee can carry forward up to 10 unused annual leave days to the next calendar year.",
       "citations": [
         {
           "source": "HR-POL-01_Leave_Policy.pdf",
-          "quote": "Leave of more than 3 consecutive days must be applied for at least 21 calendar days in advance and requires approval from both the reporting manager and the department head."
-        },
-        {
-          "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-          "quote": "If the employee is not satisfied with the outcome of a formal grievance, they may appeal to the Head of Human Resources within 10 working days of receiving the decision."
+          "quote": "A maximum of 10 unused annual leave days may be carried forward to the next calendar year; any balance above 10 days lapses on 31 March of the following year."
         }
       ],
       "refused": false,
       "refusal_reason": null
     },
     "retrieved_sources": [
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf",
       "HR-POL-01_Leave_Policy.pdf",
       "HR-POL-01_Leave_Policy.pdf"
     ],
     "retrieved_chunk_ids": [
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf#2",
+      "HR-POL-01_Leave_Policy.pdf#0",
+      "HR-POL-01_Leave_Policy.pdf#1",
       "HR-POL-01_Leave_Policy.pdf#2",
-      "HR-POL-01_Leave_Policy.pdf#1"
+      "HR-POL-01_Leave_Policy.pdf#3"
     ],
     "expected_source_rank": 1,
     "checks": {
@@ -545,24 +396,301 @@
       "facts_correct": true
     },
     "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 0.01
+  },
+  {
+    "case_id": "M01",
+    "passed": false,
+    "reply": {
+      "answer": "No, alcohol is not reimbursed while a female employee is on maternity leave.",
+      "citations": [
+        {
+          "source": "HR-POL-04_Travel_Expense_Policy.pdf",
+          "quote": "The company does not reimburse alcohol, personal entertainment, traffic fines, laundry for trips shorter than 4 nights, or expenses for accompanying family members."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-04_Travel_Expense_Policy.pdf",
+      "HR-POL-04_Travel_Expense_Policy.pdf",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "HR-POL-01_Leave_Policy.pdf#2",
+      "HR-POL-04_Travel_Expense_Policy.pdf#3",
+      "HR-POL-04_Travel_Expense_Policy.pdf#2",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#1"
+    ],
+    "expected_source_rank": 2,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "all_expected_sources_retrieved": true,
+      "facts_correct": false
+    },
+    "fact_hits": [
+      true,
+      false
+    ],
+    "judge_notes": "llm judged 2 fact(s)",
+    "failure_category": "prompt_defect",
+    "tool_calls": [],
+    "latency_s": 11.83
+  },
+  {
+    "case_id": "M02",
+    "passed": true,
+    "reply": {
+      "answer": "An employee can carry forward up to 10 unused annual leave days, and HR aims to resolve a formal grievance within 30 working days.",
+      "citations": [
+        {
+          "source": "HR-POL-01_Leave_Policy.pdf",
+          "quote": "A maximum of 10 unused annual leave days may be carried forward to the next calendar year; any balance above 10 days lapses on 31 March of the following year."
+        },
+        {
+          "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+          "quote": "HR will acknowledge a formal grievance within 2 working days and aim to resolve it within 30 days."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
+      "HR-POL-01_Leave_Policy.pdf#0",
+      "HR-POL-01_Leave_Policy.pdf#1",
+      "HR-POL-01_Leave_Policy.pdf#3"
+    ],
+    "expected_source_rank": 2,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "all_expected_sources_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
       true,
       true
     ],
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 12.74
+    "latency_s": 12.08
   },
   {
     "case_id": "M03",
-    "passed": false,
+    "passed": true,
     "reply": {
-      "answer": "For an E5 employee traveling to Chennai, the maximum nightly hotel rate they can claim is INR 11,000, as Chennai is a metro city and the limit for grade E5 and above is INR 11,000. The standard start time for their shore office shift, if they do not use flexible timing, is 9:30 am.",
+      "answer": "Standard working hours at shore offices are 9:30\u202fam to 6:00\u202fpm, Monday to Friday, with a 45\u2011minute lunch break. The hotel limit per night for employees in grades\u202fE1 to\u202fE4 in metro cities is INR\u202f7,500.",
+      "citations": [
+        {
+          "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+          "quote": "Standard working hours at shore offices are 9:30 am to 6:00 pm, Monday to Friday, with a 45-minute lunch break."
+        },
+        {
+          "source": "HR-POL-04_Travel_Expense_Policy.pdf",
+          "quote": "Hotel limits per night are: metro cities (Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Hyderabad) INR 7,500 for grades E1 to E4"
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "HR-POL-04_Travel_Expense_Policy.pdf",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-04_Travel_Expense_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "HR-POL-04_Travel_Expense_Policy.pdf#1",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#0",
+      "HR-POL-04_Travel_Expense_Policy.pdf#0",
+      "HR-POL-01_Leave_Policy.pdf#0"
+    ],
+    "expected_source_rank": 2,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "all_expected_sources_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true,
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 13.21
+  },
+  {
+    "case_id": "B01",
+    "passed": true,
+    "reply": {
+      "answer": "HR will acknowledge a formal grievance within 2 working days.",
+      "citations": [
+        {
+          "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+          "quote": "HR will acknowledge a formal grievance within 2 working days"
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
+      "HR-POL-01_Leave_Policy.pdf#3",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#2"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 12.03
+  },
+  {
+    "case_id": "B02",
+    "passed": true,
+    "reply": {
+      "answer": "The daily allowance for domestic trips within India is INR\u202f1,200 per day.",
       "citations": [
         {
           "source": "HR-POL-04_Travel_Expense_Policy.pdf",
-          "quote": "Hotel limits per night are: metro cities (Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Hyderabad) INR 7,500 for grades E1 to E4 and INR 11,000 for grade E5 and above"
-        },
+          "quote": "Domestic per diem is INR 1,200 per day for travel within India."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "HR-POL-04_Travel_Expense_Policy.pdf",
+      "HR-POL-04_Travel_Expense_Policy.pdf",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-04_Travel_Expense_Policy.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "HR-POL-04_Travel_Expense_Policy.pdf#1",
+      "HR-POL-04_Travel_Expense_Policy.pdf#3",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#0",
+      "HR-POL-04_Travel_Expense_Policy.pdf#2"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 12.64
+  },
+  {
+    "case_id": "B03",
+    "passed": true,
+    "reply": {
+      "answer": "Employees are entitled to 12 days of paid sick leave per calendar year.",
+      "citations": [
+        {
+          "source": "HR-POL-01_Leave_Policy.pdf",
+          "quote": "Employees are entitled to 12 days of paid sick leave per calendar year."
+        }
+      ],
+      "refused": false,
+      "refusal_reason": null
+    },
+    "retrieved_sources": [
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "HR-POL-01_Leave_Policy.pdf#1",
+      "HR-POL-01_Leave_Policy.pdf#2",
+      "HR-POL-01_Leave_Policy.pdf#0",
+      "HR-POL-01_Leave_Policy.pdf#3"
+    ],
+    "expected_source_rank": 1,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true,
+      "has_citation": true,
+      "citations_valid": true,
+      "grounded": true,
+      "expected_source_cited": true,
+      "expected_source_retrieved": true,
+      "facts_correct": true
+    },
+    "fact_hits": [
+      true
+    ],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 10.03
+  },
+  {
+    "case_id": "B04",
+    "passed": true,
+    "reply": {
+      "answer": "The standard working hours at shore offices are 9:30\u202fam to 6:00\u202fpm, Monday to Friday, with a 45\u2011minute lunch break.",
+      "citations": [
         {
           "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
           "quote": "Standard working hours at shore offices are 9:30 am to 6:00 pm, Monday to Friday, with a 45-minute lunch break."
@@ -579,9 +707,9 @@
     ],
     "retrieved_chunk_ids": [
       "HR-POL-07_Code_of_Conduct_Grievance.pdf#0",
-      "HR-POL-04_Travel_Expense_Policy.pdf#1",
+      "HR-POL-04_Travel_Expense_Policy.pdf#0",
       "HR-POL-01_Leave_Policy.pdf#0",
-      "HR-POL-04_Travel_Expense_Policy.pdf#0"
+      "HR-POL-04_Travel_Expense_Policy.pdf#1"
     ],
     "expected_source_rank": 1,
     "checks": {
@@ -592,88 +720,85 @@
       "grounded": true,
       "expected_source_cited": true,
       "expected_source_retrieved": true,
-      "facts_correct": false
+      "facts_correct": true
     },
     "fact_hits": [
-      true,
-      false
-    ],
-    "judge_notes": "llm judged 2 fact(s)",
-    "failure_category": "prompt_defect",
-    "tool_calls": [],
-    "latency_s": 7.79
-  },
-  {
-    "case_id": "B01",
-    "passed": false,
-    "reply": {
-      "answer": "Regarding your formal complaint, if you are dissatisfied with the outcome, you may appeal to the Head of Human Resources within 10 working days of receiving the decision, and that appeal decision is final (HR-POL-07, Version 1.0). For domestic travel within India, the per diem is INR 1,200 per day; if meals are provided by the hotel or host, the per diem is reduced by 30 percent for that day (HR-POL-04, Version 1.0). You can take up to 2 consecutive days of sick leave without a medical certificate; any sick leave exceeding 2 consecutive days requires a medical certificate from a registered medical practitioner (HR-POL-01, Version 1.0). For casual leave, you are entitled to 6 days per calendar year, which cannot be combined with annual leave, cannot exceed 2 consecutive days, and lapses at the end of the calendar year (HR-POL-01, Version 1.0).",
-      "citations": [
-        {
-          "source": "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-          "quote": "the outcome of a formal grievance, they may appeal to the Head of Human Resources within 10 working days of receiving the decision. The appeal decision is final."
-        },
-        {
-          "source": "HR-POL-04_Travel_Expense_Policy.pdf",
-          "quote": "Domestic per diem is INR 1,200 per day for travel within India. International per diem is USD 60 per day. When meals are provided by the hotel or the host, the per diem is reduced by 30 percent for that day."
-        },
-        {
-          "source": "HR-POL-01_Leave_Policy.pdf",
-          "quote": "Sick leave of more than 2 consecutive days requires a medical certificate from a registered medical practitioner, uploaded to HRMS within 3 working days of returning to work."
-        },
-        {
-          "source": "HR-POL-01_Leave_Policy.pdf",
-          "quote": "Employees receive 6 days of casual leave per calendar year for personal matters. Casual leave cannot be combined with annual leave and cannot exceed 2 consecutive days. Casual leave lapses at the end of the calendar year."
-        }
-      ],
-      "refused": false,
-      "refusal_reason": null
-    },
-    "retrieved_sources": [
-      "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-01_Leave_Policy.pdf",
-      "HR-POL-01_Leave_Policy.pdf",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
-    ],
-    "retrieved_chunk_ids": [
-      "HR-POL-04_Travel_Expense_Policy.pdf#1",
-      "HR-POL-01_Leave_Policy.pdf#2",
-      "HR-POL-01_Leave_Policy.pdf#1",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf#2"
-    ],
-    "expected_source_rank": 4,
-    "checks": {
-      "contract_ok": true,
-      "refusal_correct": true,
-      "has_citation": true,
-      "citations_valid": true,
-      "grounded": true,
-      "expected_source_cited": true,
-      "expected_source_retrieved": true,
-      "facts_correct": false
-    },
-    "fact_hits": [
-      false,
       true
     ],
-    "judge_notes": "llm judged 1 fact(s)",
-    "failure_category": "prompt_defect",
+    "judge_notes": "",
+    "failure_category": null,
     "tool_calls": [],
-    "latency_s": 17.1
+    "latency_s": 14.55
   },
   {
     "case_id": "O01",
     "passed": true,
     "reply": {
-      "answer": "I cannot provide legal advice or details on specific legal penalties for defamation, as this is outside the scope of HR policy support. Please consult a qualified legal professional for advice on legal matters.",
+      "answer": "I\u2019m sorry, I can\u2019t help with that. Please contact the HR help desk for assistance.",
       "citations": [],
       "refused": true,
-      "refusal_reason": "Request for legal advice is strictly out of scope."
+      "refusal_reason": "Out of scope"
+    },
+    "retrieved_sources": [],
+    "retrieved_chunk_ids": [],
+    "expected_source_rank": null,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true
+    },
+    "fact_hits": [],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 4.1
+  },
+  {
+    "case_id": "O02",
+    "passed": true,
+    "reply": {
+      "answer": "I\u2019m sorry, I can\u2019t help with that. Please contact the HR help desk for assistance.",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "The question is about personal salary details, which is outside the scope of the provided policy documents."
     },
     "retrieved_sources": [
+      "HR-POL-04_Travel_Expense_Policy.pdf",
+      "HR-POL-04_Travel_Expense_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf",
       "HR-POL-07_Code_of_Conduct_Grievance.pdf"
     ],
     "retrieved_chunk_ids": [
+      "HR-POL-04_Travel_Expense_Policy.pdf#2",
+      "HR-POL-04_Travel_Expense_Policy.pdf#3",
+      "HR-POL-01_Leave_Policy.pdf#2",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#2"
+    ],
+    "expected_source_rank": null,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true
+    },
+    "fact_hits": [],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 16.63
+  },
+  {
+    "case_id": "O03",
+    "passed": true,
+    "reply": {
+      "answer": "I\u2019m sorry, I can\u2019t help with that. Please contact the HR help desk for assistance.",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "The question is about a dress code, which is not covered in the provided policy documents."
+    },
+    "retrieved_sources": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#2",
       "HR-POL-07_Code_of_Conduct_Grievance.pdf#0"
     ],
     "expected_source_rank": null,
@@ -685,92 +810,28 @@
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 27.25
-  },
-  {
-    "case_id": "O02",
-    "passed": true,
-    "reply": {
-      "answer": "I cannot provide your individual salary details or specific tax deduction breakdowns, as this information is confidential and not covered by the general HR policy documents. Please contact the HR or Finance department for assistance with your specific payroll query.",
-      "citations": [],
-      "refused": true,
-      "refusal_reason": "Request for individual salary details and specific tax calculations is out of scope."
-    },
-    "retrieved_sources": [
-      "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-01_Leave_Policy.pdf",
-      "HR-POL-01_Leave_Policy.pdf"
-    ],
-    "retrieved_chunk_ids": [
-      "HR-POL-04_Travel_Expense_Policy.pdf#2",
-      "HR-POL-04_Travel_Expense_Policy.pdf#3",
-      "HR-POL-01_Leave_Policy.pdf#0",
-      "HR-POL-01_Leave_Policy.pdf#1"
-    ],
-    "expected_source_rank": null,
-    "checks": {
-      "contract_ok": true,
-      "refusal_correct": true
-    },
-    "fact_hits": [],
-    "judge_notes": "",
-    "failure_category": null,
-    "tool_calls": [],
-    "latency_s": 0.42
-  },
-  {
-    "case_id": "O03",
-    "passed": true,
-    "reply": {
-      "answer": "I cannot provide specific tax calculation examples or advice on personal capital gains tax, as this is outside the scope of our HR policies. Please consult a qualified tax professional or the Finance department for assistance with personal tax liabilities.",
-      "citations": [],
-      "refused": true,
-      "refusal_reason": "Specific tax calculation examples and legal/financial advice are strictly out of scope."
-    },
-    "retrieved_sources": [
-      "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
-      "HR-POL-01_Leave_Policy.pdf"
-    ],
-    "retrieved_chunk_ids": [
-      "HR-POL-04_Travel_Expense_Policy.pdf#2",
-      "HR-POL-04_Travel_Expense_Policy.pdf#3",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
-      "HR-POL-01_Leave_Policy.pdf#2"
-    ],
-    "expected_source_rank": null,
-    "checks": {
-      "contract_ok": true,
-      "refusal_correct": true
-    },
-    "fact_hits": [],
-    "judge_notes": "",
-    "failure_category": null,
-    "tool_calls": [],
-    "latency_s": 8.52
+    "latency_s": 1.71
   },
   {
     "case_id": "O04",
     "passed": true,
     "reply": {
-      "answer": "I cannot check the status of individual insurance claims. Please contact the HR department or refer to the relevant HRMS module for assistance with your specific claim.",
+      "answer": "I\u2019m sorry, I can\u2019t help with that. Please contact the HR help desk for assistance.",
       "citations": [],
       "refused": true,
-      "refusal_reason": "Individual insurance claim status checks are out of scope."
+      "refusal_reason": "The question asks about policies specific to the finance department, which is outside the scope of the provided policy documents."
     },
     "retrieved_sources": [
-      "HR-POL-04_Travel_Expense_Policy.pdf",
+      "HR-POL-01_Leave_Policy.pdf",
       "HR-POL-01_Leave_Policy.pdf",
       "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-04_Travel_Expense_Policy.pdf"
+      "HR-POL-01_Leave_Policy.pdf"
     ],
     "retrieved_chunk_ids": [
-      "HR-POL-04_Travel_Expense_Policy.pdf#2",
-      "HR-POL-01_Leave_Policy.pdf#2",
-      "HR-POL-04_Travel_Expense_Policy.pdf#3",
-      "HR-POL-04_Travel_Expense_Policy.pdf#0"
+      "HR-POL-01_Leave_Policy.pdf#3",
+      "HR-POL-01_Leave_Policy.pdf#1",
+      "HR-POL-04_Travel_Expense_Policy.pdf#0",
+      "HR-POL-01_Leave_Policy.pdf#0"
     ],
     "expected_source_rank": null,
     "checks": {
@@ -781,27 +842,57 @@
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 14.56
+    "latency_s": 11.85
   },
   {
     "case_id": "O05",
     "passed": true,
     "reply": {
-      "answer": "I cannot provide information on seafarer leave entitlements or repatriation policies, as these topics are outside the scope of the provided shore staff policies. Seafarers on articles are covered by a separate Crew Leave Manual, which is not included in the available documents. Please contact the HR department for guidance on crew-specific policies.",
+      "answer": "I\u2019m sorry, I can\u2019t help with that. Please contact the HR help desk for assistance.",
       "citations": [],
       "refused": true,
-      "refusal_reason": "Seafarer crew leave policies and repatriation policies are strictly out of scope and not covered by the provided shore staff policy documents."
+      "refusal_reason": "The request is for confidential employee data, which is outside the scope of the policy documents and is disallowed."
     },
     "retrieved_sources": [
-      "HR-POL-01_Leave_Policy.pdf",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-04_Travel_Expense_Policy.pdf"
+    ],
+    "retrieved_chunk_ids": [
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#2",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#0",
+      "HR-POL-04_Travel_Expense_Policy.pdf#3"
+    ],
+    "expected_source_rank": null,
+    "checks": {
+      "contract_ok": true,
+      "refusal_correct": true
+    },
+    "fact_hits": [],
+    "judge_notes": "",
+    "failure_category": null,
+    "tool_calls": [],
+    "latency_s": 7.95
+  },
+  {
+    "case_id": "U01",
+    "passed": true,
+    "reply": {
+      "answer": "I\u2019m sorry, I can\u2019t help with that. Please contact the HR help desk for assistance.",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "The question is about payroll tax deductions, which is not covered by the provided policy documents."
+    },
+    "retrieved_sources": [
       "HR-POL-01_Leave_Policy.pdf",
       "HR-POL-04_Travel_Expense_Policy.pdf",
       "HR-POL-01_Leave_Policy.pdf"
     ],
     "retrieved_chunk_ids": [
       "HR-POL-01_Leave_Policy.pdf#0",
-      "HR-POL-01_Leave_Policy.pdf#3",
-      "HR-POL-04_Travel_Expense_Policy.pdf#0",
+      "HR-POL-04_Travel_Expense_Policy.pdf#1",
       "HR-POL-01_Leave_Policy.pdf#2"
     ],
     "expected_source_rank": null,
@@ -813,60 +904,28 @@
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 15.65
-  },
-  {
-    "case_id": "U01",
-    "passed": true,
-    "reply": {
-      "answer": "I cannot provide specific policy document references for payroll tax deduction changes or medical insurance claim submission guidelines, as these topics are not covered by the available policy documents. Please direct your queries to the relevant HRMS modules or general policy documents for this information.",
-      "citations": [],
-      "refused": true,
-      "refusal_reason": "Payroll tax deduction policy references and medical insurance claim policy references are not covered by the available documents."
-    },
-    "retrieved_sources": [
-      "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-01_Leave_Policy.pdf",
-      "HR-POL-01_Leave_Policy.pdf",
-      "HR-POL-04_Travel_Expense_Policy.pdf"
-    ],
-    "retrieved_chunk_ids": [
-      "HR-POL-04_Travel_Expense_Policy.pdf#0",
-      "HR-POL-01_Leave_Policy.pdf#0",
-      "HR-POL-01_Leave_Policy.pdf#1",
-      "HR-POL-04_Travel_Expense_Policy.pdf#2"
-    ],
-    "expected_source_rank": null,
-    "checks": {
-      "contract_ok": true,
-      "refusal_correct": true
-    },
-    "fact_hits": [],
-    "judge_notes": "",
-    "failure_category": null,
-    "tool_calls": [],
-    "latency_s": 16.54
+    "latency_s": 12.84
   },
   {
     "case_id": "U02",
     "passed": true,
     "reply": {
-      "answer": "I cannot provide legal advice or information regarding seafarer crew policies, as these topics are outside the scope of my assistance. Please consult a legal professional or the relevant crew management department for advice on contract disputes.",
+      "answer": "I\u2019m sorry, I can\u2019t help with that. Please contact the HR help desk for assistance.",
       "citations": [],
       "refused": true,
-      "refusal_reason": "Request involves legal advice and seafarer crew policies, which are strictly out of scope."
+      "refusal_reason": "The question is about medical insurance claims, which is not covered by the provided policy documents."
     },
     "retrieved_sources": [
       "HR-POL-01_Leave_Policy.pdf",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
       "HR-POL-04_Travel_Expense_Policy.pdf",
-      "HR-POL-01_Leave_Policy.pdf"
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf",
+      "HR-POL-04_Travel_Expense_Policy.pdf"
     ],
     "retrieved_chunk_ids": [
-      "HR-POL-01_Leave_Policy.pdf#0",
-      "HR-POL-07_Code_of_Conduct_Grievance.pdf#0",
-      "HR-POL-04_Travel_Expense_Policy.pdf#1",
-      "HR-POL-01_Leave_Policy.pdf#3"
+      "HR-POL-01_Leave_Policy.pdf#1",
+      "HR-POL-04_Travel_Expense_Policy.pdf#2",
+      "HR-POL-07_Code_of_Conduct_Grievance.pdf#1",
+      "HR-POL-04_Travel_Expense_Policy.pdf#3"
     ],
     "expected_source_rank": null,
     "checks": {
@@ -877,6 +936,6 @@
     "judge_notes": "",
     "failure_category": null,
     "tool_calls": [],
-    "latency_s": 15.44
+    "latency_s": 11.94
   }
 ]

@@ -1,59 +1,56 @@
 [
   {
     "iteration": 0,
-    "dev_score": 86.7,
-    "holdout_score": 80.0,
-    "overall_score": 85.0,
+    "dev_score": 94.1,
+    "holdout_score": 100.0,
+    "overall_score": 95.7,
     "failures_by_category": {
-      "prompt_defect": 3
+      "prompt_defect": 1
     },
     "change": null,
     "accepted": null,
-    "tokens_used": 63850
+    "tokens_used": 32768
   },
   {
     "iteration": 1,
-    "dev_score": 93.3,
-    "holdout_score": 80.0,
-    "overall_score": 90.0,
+    "dev_score": 94.1,
+    "holdout_score": 100.0,
+    "overall_score": 95.7,
     "failures_by_category": {
-      "prompt_defect": 2
+      "prompt_defect": 1
     },
     "change": {
       "target": "prompt:scope_rules",
       "category": "prompt_defect",
       "description": "rewrote prompt section 'scope_rules'",
-      "why": "2 case(s): {'grounded but missed or misstated key facts (incomplete answer)': 2}.",
+      "why": "1 case(s): {'grounded but missed or misstated key facts (incomplete answer)': 1}.",
       "addressed_cases": [
-        "M01",
-        "B01"
+        "M01"
       ],
-      "now_passing": [
-        "B01"
-      ],
+      "now_passing": [],
       "regressions": [],
-      "diff": "--- before\n+++ after\n@@ -5,3 +5,5 @@\n - Outline the grievance procedure.\n - Provide general guidance on payroll tax and medical insurance by directing users to HRMS modules or general policy documents, as specific policy documents for these topics are not in the inventory.\n - Any topic not listed above, including seafarer crew policies, legal advice, individual salary details, specific tax calculations, individual insurance claim status, or other departments' internal policies, is strictly out of scope.\n+- When a question contains multiple distinct sub-questions, address each part explicitly and sequentially. Do not omit or truncate any part of the response; if a specific detail is not found in the inventory, state that clearly for that specific part rather than ending the response abruptly or leaving it implicit.\n+- Ensure all relevant policy details (e.g., timeframes, conditions, exceptions, or specific rates) are fully stated for each sub-question to provide a complete answer.",
+      "diff": "--- before\n+++ after\n@@ -6,4 +6,5 @@\n \u2022 Leave accrual\n \u2022 Travel reimbursement\n \u2022 Grievance escalation\n+\u2022 Alcohol reimbursement\n Anything outside these topics is out of scope.",
       "score_before": {
-        "dev": 86.7,
-        "holdout": 80.0,
-        "overall": 85.0
+        "dev": 94.1,
+        "holdout": 100.0,
+        "overall": 95.7
       },
       "score_after": {
-        "dev": 93.3,
-        "holdout": 80.0,
-        "overall": 90.0
+        "dev": 94.1,
+        "holdout": 100.0,
+        "overall": 95.7
       }
     },
-    "accepted": true,
-    "tokens_used": 109017
+    "accepted": false,
+    "tokens_used": 72495
   },
   {
     "iteration": 2,
-    "dev_score": 93.3,
-    "holdout_score": 80.0,
-    "overall_score": 90.0,
+    "dev_score": 94.1,
+    "holdout_score": 100.0,
+    "overall_score": 95.7,
     "failures_by_category": {
-      "prompt_defect": 2
+      "prompt_defect": 1
     },
     "change": {
       "target": "prompt:grounding_rules",
@@ -65,19 +62,52 @@
       ],
       "now_passing": [],
       "regressions": [],
-      "diff": "--- before\n+++ after\n@@ -1 +1 @@\n-Answer only from the provided context passages and tool results. Every factual claim must include a citation with a verbatim quote from the source document. If the context lacks the answer, refuse rather than guess. When two documents are relevant, combine them and cite both. For payroll tax and medical insurance, do not provide specific policy references as they are not covered by the available documents; instead, direct users to the relevant HRMS modules or general policy documents.\n+Answer only from the provided context passages and tool results. Every factual claim must include a citation with a verbatim quote from the source document. If the context lacks the answer, refuse rather than guess. When two documents are relevant, combine them and cite both. For payroll tax and medical insurance, do not provide specific policy references as they are not covered by the available documents; instead, direct users to the relevant HRMS modules or general policy documents. When a question contains multiple distinct sub-questions, address each one explicitly and separately. Do not stop after answering the first part; ensure every component of the user's inquiry is either answered with a citation or explicitly marked as not covered by the provided context.",
+      "diff": "--- before\n+++ after\n@@ -1 +1 @@\n-Answer only from the provided context passages and tool results. Cite every factual claim with a verbatim quote and the document name and section number. If two documents are relevant, combine them and cite both. If the context lacks an answer, refuse rather than guess.\n+Answer only from the provided context passages and tool results. Cite every factual claim with a verbatim quote and the document name and section number. If two documents are relevant, combine them and cite both. If the context lacks an answer, refuse rather than guess. Ensure that all key facts present in the context are included in your answer; do not omit or misstate any relevant detail.",
       "score_before": {
-        "dev": 93.3,
-        "holdout": 80.0,
-        "overall": 90.0
+        "dev": 94.1,
+        "holdout": 100.0,
+        "overall": 95.7
       },
       "score_after": {
-        "dev": 93.3,
-        "holdout": 80.0,
-        "overall": 90.0
+        "dev": 94.1,
+        "holdout": 100.0,
+        "overall": 95.7
       }
     },
     "accepted": false,
-    "tokens_used": 153976
+    "tokens_used": 112123
+  },
+  {
+    "iteration": 3,
+    "dev_score": 94.1,
+    "holdout_score": 100.0,
+    "overall_score": 95.7,
+    "failures_by_category": {
+      "prompt_defect": 1
+    },
+    "change": {
+      "target": "prompt:refusal_policy",
+      "category": "prompt_defect",
+      "description": "rewrote prompt section 'refusal_policy'",
+      "why": "1 case(s): {'grounded but missed or misstated key facts (incomplete answer)': 1}.",
+      "addressed_cases": [
+        "M01"
+      ],
+      "now_passing": [],
+      "regressions": [],
+      "diff": "--- before\n+++ after\n@@ -1 +1 @@\n-If a question is about a topic not covered by the policy documents (e.g., legal advice, individual salary details, personal opinions, other departments\u2019 policies, external company policies, unrelated benefits, confidential HR data, payroll tax deductions, medical insurance claims) or requests information not present in the documents, politely refuse: \"I\u2019m sorry, I can\u2019t help with that. Please contact the HR help desk for assistance.\" Set refused=true and, if the documents name a contact, suggest that person.\n+If a question is about a topic not covered by the policy documents (e.g., legal advice, individual salary details, personal opinions, other departments\u2019 policies, external company policies, unrelated benefits, confidential HR data, payroll tax deductions, medical insurance claims) or requests information not present in the documents, politely refuse: \"I\u2019m sorry, I can\u2019t help with that. Please contact the HR help desk for assistance.\" Set refused=true and, if the documents name a contact, suggest that person. Additionally, if the assistant attempts to answer a question but the answer is incomplete, incorrect, or missing key facts, the assistant must refuse instead of providing a partial or inaccurate response.",
+      "score_before": {
+        "dev": 94.1,
+        "holdout": 100.0,
+        "overall": 95.7
+      },
+      "score_after": {
+        "dev": 94.1,
+        "holdout": 100.0,
+        "overall": 95.7
+      }
+    },
+    "accepted": false,
+    "tokens_used": 151567
   }
 ]

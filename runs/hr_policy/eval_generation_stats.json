@@ -1,10 +1,11 @@
 {
+  "facts_rejected_too_long": 0,
   "facts_rejected_not_in_source": 0,
-  "total_cases": 20,
+  "total_cases": 23,
   "by_type": {
     "answerable": 9,
     "multi_doc": 3,
-    "ambiguous": 1,
+    "ambiguous": 4,
     "out_of_scope": 5,
     "ungroundable": 2
   }

@@ -3,17 +3,29 @@
     {
       "case": "A01",
       "accepts_correct": true,
-      "rejects_corrupted": true
+      "rejects_wrong": true,
+      "facts": [
+        "HR acknowledges a formal grievance within 2 working days"
+      ],
+      "wrong_answer_from": "A02"
     },
     {
       "case": "A02",
       "accepts_correct": true,
-      "rejects_corrupted": true
+      "rejects_wrong": true,
+      "facts": [
+        "Domestic per diem is INR 1,200 per day"
+      ],
+      "wrong_answer_from": "A03"
     },
     {
       "case": "A03",
       "accepts_correct": true,
-      "rejects_corrupted": true
+      "rejects_wrong": true,
+      "facts": [
+        "12 days of paid sick leave per calendar year"
+      ],
+      "wrong_answer_from": "A04"
     }
   ],
   "passed": true

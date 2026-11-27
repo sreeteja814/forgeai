@@ -1,8 +1,8 @@
 {
-  "calls": 118,
-  "prompt_tokens": 136303,
-  "completion_tokens": 17673,
-  "total_tokens": 153976,
+  "calls": 148,
+  "prompt_tokens": 140208,
+  "completion_tokens": 11359,
+  "total_tokens": 151567,
   "by_task": {
     "intake.questions(cached)": {
       "calls": 1,
@@ -10,7 +10,7 @@
       "completion_tokens": 0
     },
     "intake.autoanswer(cached)": {
-      "calls": 4,
+      "calls": 5,
       "prompt_tokens": 0,
       "completion_tokens": 0
     },
@@ -24,63 +24,68 @@
       "prompt_tokens": 0,
       "completion_tokens": 0
     },
-    "gen.prompt": {
+    "gen.prompt(cached)": {
       "calls": 1,
-      "prompt_tokens": 1351,
-      "completion_tokens": 529
-    },
-    "gen.tools": {
-      "calls": 1,
-      "prompt_tokens": 2220,
-      "completion_tokens": 7
-    },
-    "eval.qa": {
-      "calls": 9,
-      "prompt_tokens": 4468,
-      "completion_tokens": 953
-    },
-    "eval.multidoc": {
-      "calls": 3,
-      "prompt_tokens": 1868,
-      "completion_tokens": 458
-    },
-    "eval.ambiguous": {
-      "calls": 1,
-      "prompt_tokens": 255,
-      "completion_tokens": 74
-    },
-    "eval.out_of_scope": {
-      "calls": 1,
-      "prompt_tokens": 330,
-      "completion_tokens": 135
-    },
-    "eval.ungroundable": {
-      "calls": 1,
-      "prompt_tokens": 309,
-      "completion_tokens": 94
-    },
-    "judge.facts": {
-      "calls": 25,
-      "prompt_tokens": 12851,
-      "completion_tokens": 3938
-    },
-    "agent.answer": {
-      "calls": 60,
-      "prompt_tokens": 111625,
-      "completion_tokens": 11110
-    },
-    "judge.facts(cached)": {
-      "calls": 7,
       "prompt_tokens": 0,
       "completion_tokens": 0
     },
+    "gen.tools(cached)": {
+      "calls": 1,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "eval.qa(cached)": {
+      "calls": 9,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "eval.multidoc(cached)": {
+      "calls": 3,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "eval.ambiguous(cached)": {
+      "calls": 1,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "eval.out_of_scope(cached)": {
+      "calls": 1,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "eval.ungroundable(cached)": {
+      "calls": 1,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "judge.facts(cached)": {
+      "calls": 22,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "agent.answer(cached)": {
+      "calls": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "agent.answer": {
+      "calls": 88,
+      "prompt_tokens": 136310,
+      "completion_tokens": 10216
+    },
+    "judge.facts": {
+      "calls": 6,
+      "prompt_tokens": 2655,
+      "completion_tokens": 702
+    },
     "optimizer.patch": {
-      "calls": 2,
-      "prompt_tokens": 1026,
-      "completion_tokens": 375
+      "calls": 3,
+      "prompt_tokens": 1243,
+      "completion_tokens": 441
     }
   },
-  "wall_time_s": 1020.9,
-  "agent_model": "qwen/qwen3.8-27b",
+  "wall_time_s": 963.8,
+  "agent_model": "openai/gpt-oss-20b",
   "judge_model": "openai/gpt-oss-120b"
 }

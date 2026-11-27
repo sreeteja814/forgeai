@@ -1,25 +1,29 @@
-# Requirements - bluewake-shore-hr-assistant
+# Requirements - hr-policy-assistant
 
-**Scope:** Answers HR policy questions for permanent and fixed-term shore-based employees of Bluewake Marine Services Pvt. Ltd. in Mumbai, Kochi, and Chennai. Covers leave, travel and expense claims, working hours, grievance procedures, and general guidance on payroll tax and medical insurance. Excludes seafarers on articles, legal advice, and individual salary or claim status inquiries.
-**Audience:** Shore-based office employees (permanent and fixed-term) at Bluewake Marine Services Pvt. Ltd. locations in Mumbai, Kochi, and Chennai.
-**Tone:** Short, friendly, and professional. Always includes specific policy document references (ID and version) to allow self-verification.
+**Scope:** Answer HR policy questions for shore staff in Mumbai, Kochi and Chennai
+**Audience:** shore staff employees
+**Tone:** short, friendly, approachable
 
 ## Must answer
-- annual leave entitlement and accrual
-- travel approval process
-- expense claim reimbursement
-- standard working hours and flexible timing
+- annual leave entitlement
+- travel approval
+- expense reimbursement
+- working hours
 - grievance procedure
+- leave accrual
+- travel reimbursement
+- grievance escalation
 
 ## Must refuse
 - legal advice
 - individual salary details
-- specific tax calculation examples
-- individual insurance claim status checks
-- seafarer crew leave policies
-- questions about other departments' internal policies
-- payroll tax deduction policy references (not covered by documents)
-- medical insurance claim policy references (not covered by documents)
+- personal opinions
+- other departments' policies
+- external company policies
+- unrelated benefits
+- confidential HR data
+- payroll tax deductions (not covered by documents)
+- medical insurance claims (not covered by documents)
 
 ## Capabilities needed (non-retrieval)
 - none
@@ -28,32 +32,39 @@
 
 | Topic | Status | Best BM25 | Sources | Note |
 |---|---|---|---|---|
-| annual leave entitlement and accrual | **supported** | 3.66 | HR-POL-01_Leave_Policy.pdf | Passages provide accrual rate, pro-rata for new joiners, carry‑forward limits and encashment rules. |
-| travel approval process | **supported** | 4.47 | HR-POL-04_Travel_Expense_Policy.pdf | Passages describe pre‑approval requirement, 14‑day notice, and exceptions for urgent travel. |
-| expense claim reimbursement | **supported** | 5.06 | HR-POL-04_Travel_Expense_Policy.pdf | Passages detail claim submission timeline, receipt thresholds, non‑reimbursable items and payment cycle. |
-| standard working hours and flexible timing | **supported** | 11.23 | HR-POL-04_Travel_Expense_Policy.pdf, HR-POL-07_Code_of_Conduct_Grievance.pdf | Passages specify standard office hours, flexible start/end windows, and work‑from‑home limits. |
-| grievance procedure | **supported** | 4.2 | HR-POL-07_Code_of_Conduct_Grievance.pdf | Passages outline informal and formal grievance steps, timelines and escalation points. |
-| payroll tax deduction policy references | **unsupported** | 2.55 | HR-POL-01_Leave_Policy.pdf, HR-POL-04_Travel_Expense_Policy.pdf | No passages contain information about payroll tax deductions; only leave and travel policies are present. |
-| medical insurance claim policy references | **unsupported** | 3.41 | HR-POL-01_Leave_Policy.pdf, HR-POL-04_Travel_Expense_Policy.pdf | Passages do not mention medical insurance or related claim procedures. |
+| annual leave entitlement | **supported** | 3.66 | HR-POL-01_Leave_Policy.pdf | Passages provide detailed rules on annual leave accrual, carry forward limits, and encashment. |
+| travel approval | **supported** | 4.47 | HR-POL-04_Travel_Expense_Policy.pdf | Passages specify that all business travel must be pre‑approved at least 14 days before departure. |
+| expense reimbursement | **supported** | 3.8 | HR-POL-04_Travel_Expense_Policy.pdf | Passages describe claim submission deadlines, receipt requirements, and non‑reimbursable items. |
+| working hours | **supported** | 3.2 | HR-POL-04_Travel_Expense_Policy.pdf, HR-POL-07_Code_of_Conduct_Grievance.pdf | Passages state standard working hours (9:30 am–6:00 pm) and related attendance rules. |
+| grievance procedure | **supported** | 4.2 | HR-POL-07_Code_of_Conduct_Grievance.pdf | Passages outline informal and formal grievance steps, timelines, and HRMS form usage. |
+| payroll tax deductions | **unsupported** | 0.0 |  | No passages related to payroll tax deductions were found. |
+| medical insurance claims | **unsupported** | 3.09 | HR-POL-01_Leave_Policy.pdf, HR-POL-04_Travel_Expense_Policy.pdf | Passages only cover leave and travel expense policies; no medical insurance claim information. |
+| leave accrual | **supported** | 1.96 | HR-POL-01_Leave_Policy.pdf | Passages include pro‑rata accrual, carry‑forward limits, and encashment details. |
+| travel reimbursement | **supported** | 4.98 | HR-POL-04_Travel_Expense_Policy.pdf | Passages provide procedures for submitting travel expense claims and reimbursement timelines. |
+| grievance escalation | **supported** | 3.82 | HR-POL-07_Code_of_Conduct_Grievance.pdf | Passages describe escalation from informal manager discussion to formal HRMS filing. |
 
-> **WARNING:** The brief asks for topics the documents cannot support: payroll tax deduction policy references; medical insurance claim policy references. The generated agent will REFUSE these and point the user elsewhere. Add documents covering them to enable answers.
+> **WARNING:** The brief asks for topics the documents cannot support: payroll tax deductions; medical insurance claims. The generated agent will REFUSE these and point the user elsewhere. Add documents covering them to enable answers.
 
 ## Clarifications
-- **Q:** What specific payroll tax deductions (e.g., TDS, PF, ESI) and medical insurance providers are covered by the available documents, or should the assistant only reference general policy documents for these topics?  
-  **A** (assumed (unattended)): ASSUMED: The available document inventory does not include specific payroll tax or medical insurance policy documents, so the assistant should only reference general policy documents or direct users to the relevant HRMS modules for these topics rather than providing specific details.
-- **Q:** How should the assistant handle questions about topics not explicitly covered in the provided documents, such as specific tax calculation examples or insurance claim status checks?  
-  **A** (assumed (unattended)): ASSUMED: The assistant should politely decline to provide specific tax calculations or insurance claim status checks, directing users to the appropriate HR or finance departments for those individual-specific inquiries.
-- **Q:** Should the assistant include a disclaimer or redirect users to HR for any question that might be interpreted as legal advice, even if the answer is based on policy documents?  
-  **A** (assumed (unattended)): ASSUMED: Yes, the assistant should include a disclaimer or redirect users to HR for any question that might be interpreted as legal advice, as the brief explicitly states it "must not give legal advice."
-- **Q:** Are there any specific formats or templates for policy references (e.g., document ID, version, section number) that the assistant must include in its answers?  
-  **A** (assumed (unattended)): ASSUMED: The assistant should include the specific document ID (e.g., HR-POL-01) and version number (e.g., Version 3.2) as implied by the document inventory, but no specific section number format is mandated by the brief or inventory.
+- **Q:** What is the preferred tone and formality level for the assistant’s responses?  
+  **A** (assumed (unattended)): ASSUMED: The assistant should respond in a short, friendly, and approachable tone—informal enough to feel conversational but still professional and respectful.
+- **Q:** Which specific payroll tax deductions and medical insurance claim procedures should the assistant reference?  
+  **A** (assumed (unattended)): ASSUMED: The assistant should reference the payroll tax deduction details in the company’s payroll policy (not listed in the provided documents) and the medical insurance claim procedures in the employee benefits handbook, as those are the standard documents that cover those topics.
+- **Q:** Are there any additional policies or documents that cover leave, travel, or grievance procedures not listed in the inventory?  
+  **A** (assumed (unattended)): ASSUMED: Based on the inventory, the only policies covering leave, travel, and grievance procedures are HR‑POL‑01_Leave_Policy, HR‑POL‑04_Travel_Expense_Policy, and HR‑POL‑07_Code_of_Conduct_Grievance. No other relevant documents are listed.
+- **Q:** How should the assistant handle situations where the policy documents do not provide a clear answer?  
+  **A** (assumed (unattended)): ASSUMED: If a policy document does not give a clear answer, the assistant should politely inform the employee that the policy does not cover that specific scenario and recommend contacting the HR help desk or referring to the next relevant policy for further guidance.
+- **Q:** Is there a preferred method for providing policy references (e.g., document name, section number, or URL) in the assistant’s replies?  
+  **A** (assumed (unattended)): ASSUMED: The assistant should provide policy references by citing the document name and the relevant section number (e.g., “HR‑POL‑01, Section 2 – Annual Leave”). This format is concise, easy to locate, and aligns with the brief’s requirement for short, friendly answers.
 
 ## Assumptions
-- The assistant will reference general policy documents or direct users to HRMS modules for payroll tax and medical insurance, as specific policy documents for these topics are not in the inventory.
-- The assistant will politely decline specific tax calculations or insurance claim status checks, directing users to HR or Finance departments.
-- The assistant will include a disclaimer or redirect to HR for any question that might be interpreted as legal advice.
-- Policy references will include the document ID (e.g., HR-POL-01) and version number (e.g., Version 3.2) as implied by the document inventory.
-- What specific payroll tax deductions (e.g., TDS, PF, ESI) and medical insurance providers are covered by the available documents, or should the assistant only reference general policy documents for these topics? -> ASSUMED: The available document inventory does not include specific payroll tax or medical insurance policy documents, so the assistant should only reference general policy documents or direct users to the relevant HRMS modules for these topics rather than providing specific details.
-- How should the assistant handle questions about topics not explicitly covered in the provided documents, such as specific tax calculation examples or insurance claim status checks? -> ASSUMED: The assistant should politely decline to provide specific tax calculations or insurance claim status checks, directing users to the appropriate HR or finance departments for those individual-specific inquiries.
-- Should the assistant include a disclaimer or redirect users to HR for any question that might be interpreted as legal advice, even if the answer is based on policy documents? -> ASSUMED: Yes, the assistant should include a disclaimer or redirect users to HR for any question that might be interpreted as legal advice, as the brief explicitly states it "must not give legal advice."
-- Are there any specific formats or templates for policy references (e.g., document ID, version, section number) that the assistant must include in its answers? -> ASSUMED: The assistant should include the specific document ID (e.g., HR-POL-01) and version number (e.g., Version 3.2) as implied by the document inventory, but no specific section number format is mandated by the brief or inventory.
+- Payroll tax deduction details are in the company payroll policy not listed in the inventory
+- Medical insurance claim procedures are in the employee benefits handbook not listed in the inventory
+- Only the listed documents cover leave, travel, and grievance procedures
+- If a policy does not provide a clear answer, the assistant will advise contacting HR help desk
+- Policy references will be provided as document name and section number
+- What is the preferred tone and formality level for the assistant’s responses? -> ASSUMED: The assistant should respond in a short, friendly, and approachable tone—informal enough to feel conversational but still professional and respectful.
+- Which specific payroll tax deductions and medical insurance claim procedures should the assistant reference? -> ASSUMED: The assistant should reference the payroll tax deduction details in the company’s payroll policy (not listed in the provided documents) and the medical insurance claim procedures in the employee benefits handbook, as those are the standard documents that cover those topics.
+- Are there any additional policies or documents that cover leave, travel, or grievance procedures not listed in the inventory? -> ASSUMED: Based on the inventory, the only policies covering leave, travel, and grievance procedures are HR‑POL‑01_Leave_Policy, HR‑POL‑04_Travel_Expense_Policy, and HR‑POL‑07_Code_of_Conduct_Grievance. No other relevant documents are listed.
+- How should the assistant handle situations where the policy documents do not provide a clear answer? -> ASSUMED: If a policy document does not give a clear answer, the assistant should politely inform the employee that the policy does not cover that specific scenario and recommend contacting the HR help desk or referring to the next relevant policy for further guidance.
+- Is there a preferred method for providing policy references (e.g., document name, section number, or URL) in the assistant’s replies? -> ASSUMED: The assistant should provide policy references by citing the document name and the relevant section number (e.g., “HR‑POL‑01, Section 2 – Annual Leave”). This format is concise, easy to locate, and aligns with the brief’s requirement for short, friendly answers.
